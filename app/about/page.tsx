@@ -7,6 +7,11 @@ import PrivacyStatement from '@/components/about/privacystatement'
 import MentorJoinUs from '@/components/about/mentorjoinus'
 import Footer from '@/components/footer'
 
+export const metadata = {
+    title: 'About Rawan Mentorship',
+    description: 'Fostering academic and professional excellence among Uyghur youth.'
+}
+
 export default function Page() {
     return (
         <main className={pagestyles["page-content"]}>

@@ -7,6 +7,11 @@ import JoinRawan from '@/components/join/joinrawan'
 import Feedback from '@/components/join/feedback'
 import Footer from '@/components/footer'
 
+export const metadata = {
+    title: 'Join Rawan Mentorship',
+    description: 'Fostering academic and professional excellence among Uyghur youth.'
+}
+
 export default function Page() {
     return (
         <main className={join["page-content"]}>

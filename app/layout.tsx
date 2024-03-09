@@ -34,8 +34,8 @@ const rubik = Rubik({
 });
 
 export const metadata = {
-  title: 'Page Title',
-  description: 'Page Description',
+  title: 'Rawan Mentorship',
+  description: 'Fostering academic and professional excellence among Uyghur youth.'
 }
 
 export default function RootLayout({
