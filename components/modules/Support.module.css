@@ -1,0 +1,188 @@
+.legal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.legal-paragraph {
+    align-self: stretch;
+
+    color: var(--blue-0, #E3F5FF);
+    font-family: "PT Sans";
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+
+    transition: opacity 0.5s ease-in-out
+}
+
+.donate-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.form-rows {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.donate-amt {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.h2 {
+    align-self: stretch;
+
+    color: var(--blue-0, #E3F5FF);
+    font-family: "Averia Serif Libre";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.donate-amt-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.donate-amt-button {
+    display: flex;
+    width: 146px;
+    padding: 20px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-top: none;
+    border-left: 3px solid var(--blue-3, #AAE0FF);
+    border-right: none;
+    border-bottom: none;
+
+    background: var(--blue-0, #E3F5FF);
+    transition: background 0.4s ease,
+                color 0.4s ease;
+
+    color: var(--blue-5, #003249);
+    font-family: Rubik;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.first-button {
+    border-left: none;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.last-button {
+    border-radius: 0px 10px 10px 0px;
+}
+
+.donate-freq {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.donate-freq-row {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.donate-freq-button {
+    display: flex;
+    padding: 20px 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex: 1 0 0;
+
+    border-top: none;
+    border-left: 3px solid var(--blue-3, #AAE0FF);
+    border-right: none;
+    border-bottom: none;
+
+    background: var(--blue-0, #E3F5FF);
+    transition: background 0.4s ease,
+                color 0.4s ease;
+
+    color: var(--blue-5, #003249);
+    font-family: Rubik;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.donate-freq-button.first-button {
+    border-left: none;
+}
+
+.donate-amt-button:hover, .donate-freq-button:hover {
+    background-color: #003249;
+    color: white;
+}
+
+.selected-button {
+    background-color: #003249;
+    color: white;
+}
+
+.button {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 10px;
+    background: var(--purple-1, #412234);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    transition: background 0.3s;
+}
+
+.button:hover {
+    background: #1c0d15;
+}
+
+.button-text {
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: lowercase;
+}
+
+.button-frame {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    box-sizing: border-box;
+}
+

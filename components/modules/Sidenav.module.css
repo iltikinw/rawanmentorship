@@ -1,0 +1,84 @@
+.navbar {
+    display: flex;
+    flex: 1;
+    width: 370px;
+    height: 100vh;
+    padding: 80px 60px;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    background: var(--blue-header, #D3F1FF);
+    box-sizing: border-box;
+
+    position: sticky;
+    top: 0;
+}
+
+.rawan-logo {
+    width: 175px;
+    height: 175px;
+}
+
+.menu-bar {
+    display: flex;
+    padding: 20px 0px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.menu-item {
+    display: flex;
+    padding: 20px 40px 20px 0px;
+    align-items: center;
+    gap: 15px;
+    align-self: stretch;
+    position: relative
+}
+
+.menu-item-text {
+    color: var(--blue-5, #003249);
+    font-family: Rubik;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    transition: color 0.3s;
+}
+
+.menu-item:hover .menu-item-text {
+    color: var(--blue-4, #007EA7);
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+}
+
+.star {
+    width: 50px;
+    height: 50px;
+    transition: transform 0.3s ease;
+    /* Initial rotation state */
+    transform: rotate(0deg);
+}
+
+.star:hover {
+    /* Rotate 1 degree on hover */
+    transform: rotate(20deg);
+}
+
+.menu-item-star {
+    width: 25px;
+    height: 25px;  
+    fill: var(--blue-4, #007EA7);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.menu-item:hover .menu-item-star {
+    opacity: 1;
+}

@@ -1,0 +1,252 @@
+.page-content {
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    background: url('../../public/bg-moon-pattern.png') repeat;
+}
+
+.page-section-top {
+    display: flex;
+    padding: 150px 50px 100px 50px;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(180deg, #BDEAFF 0%, rgba(255, 255, 255, 0.00) 27.28%)
+}
+
+.page-section {
+    display: flex;
+    padding: 0px 50px 150px 50px;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.join-cards {
+    display: flex;
+    align-items: flex-start;
+}
+
+.join-card {
+    display: flex;
+    padding: 10px;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.join-card-extend {
+    align-self: stretch;
+}
+
+.join-card-content {
+    display: flex;
+    width: 480px;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.header-content {
+    display: flex;
+    padding: 60px 40px 50px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 10px 10px 0 0;
+}
+
+.h2 {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: "Averia Serif Libre";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.paragraph {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: "PT Sans";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.bottom-content {
+    display: flex;
+    padding: 50px 40px 60px 40px;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    align-self: stretch;
+    border-radius: 0 0 10px 10px;
+}
+
+.bottom-content-extend {
+    justify-content: space-between;
+    flex: 1 0 0;
+}
+
+.text-items {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+}
+
+.button-light {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 10px;
+    background: var(--blue-3, #AAE0FF);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    transition: background ease 0.3s;
+}
+
+.button-light:hover {
+    background: #d8f1ff;
+}
+
+.button-light-text {
+    color: var(--blue-5, #003249);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: lowercase;
+}
+
+.button-dark {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 10px;
+    background: var(--blue-4, #007EA7);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    transition: background ease 0.3s;
+}
+
+.button-dark:hover {
+    background: #1f99c1;
+}
+
+.button-dark-text {
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: lowercase;
+}
+
+.text-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7.5px;
+    align-self: stretch;
+}
+
+.text-item-heading {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.text-item-paragraph {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: "PT Sans";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.text-item-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.text-item-bullets {
+    list-style-type: disc;
+    align-self: stretch;
+    margin: 0;
+    padding: 0;
+    padding-left: 20px;
+
+    color: var(--white, #FFF);
+    font-family: "PT Sans";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.heading-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    align-self: stretch;
+
+    border-radius: 10px;
+    background: var(--blue-bg, #BDEAFF);
+}
+
+.support-full {
+    position: relative;
+}
+
+.support-block {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+    display: flex;
+    padding: 150px 50px 120px 50px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;
+    width: fit-content;
+    align-items: center;
+    align-items: center;
+}
+
+.support-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    height: 100%;
+}

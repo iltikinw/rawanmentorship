@@ -1,0 +1,204 @@
+.page-section {
+    display: flex;
+    width: fit-content;
+    padding: 150px 50px;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(180deg, #BDEAFF 0%, rgba(255, 255, 255, 0.00) 27.28%), 
+                url('../../public/bg-moon-pattern.png') repeat;
+}
+
+.mentor-blocks {
+    display: flex;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.mentor-column {
+    display: flex;
+    padding: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1 0 0;
+}
+
+.mentor-column-right {
+    padding: 200px 10px 100px 10px;
+}
+
+.mentor-block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+.mentor-block-rotate-l {
+    transform: rotate(-1deg);
+}
+
+.mentor-block-rotate-r {
+    transform: rotate(1deg);
+}
+
+.mentor-block-header {
+    display: flex;
+    padding: 40px 40px 20px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    align-self: stretch;
+    border-radius: 10px 10px 0 0;
+}
+
+.mentor-block-header-1 {
+    background: var(--blue-4, #007EA7);
+}
+
+.mentor-block-header-2 {
+    background: #00A4D9;
+}
+
+.mentor-block-header-3 {
+    background: #00A4DA;
+}
+
+.mentor-block-name {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+}
+
+.mentor-block-name-text {
+    color: var(--white, #FFF);
+    text-align: right;
+    font-family: Rubik;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.mentor-block-name-star {
+    width: 57px;
+    height: 57px;
+
+    fill: #006C8F;
+}
+
+.mentor-block-columns {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+}
+
+.mentor-block-headers {
+    display: flex;
+    height: auto;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.mentor-block-h2 {
+    flex: 1 0 0;
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.mentor-block-h3 {
+    flex: 1 0 0;
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.mentor-block-h4 {
+    flex: 1 0 0;
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.mentor-block-content {
+    display: flex;
+    padding: 20px 40px 60px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    align-self: stretch;
+    border-radius: 0 0 10px 10px;
+}
+
+.mentor-block-content-1 {
+    background: #006C8F;
+}
+
+.mentor-block-content-2 {
+    background: #0091C0;
+}
+
+.mentor-block-content-3 {
+    background: #00B5EF;
+}
+
+.text-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7.5px;
+    align-self: stretch;
+}
+
+.text-item-heading {
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.text-item-paragraph {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: "PT Sans";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.paragraph-italic {
+    align-self: stretch;
+
+    color: var(--blue-4, #007EA7);
+    text-align: center;
+    font-family: "PT Sans";
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+}
