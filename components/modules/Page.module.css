@@ -1,7 +1,7 @@
 .page-main {
     display: grid;
     justify-items: start;
-    grid-template-columns: 370px auto;
+    grid-template-columns: 25.6944vw auto;
     grid-template-rows: auto;
     box-sizing: border-box;
 }
@@ -16,10 +16,10 @@
 
 .home-hero {
     display: flex;
-    padding: 150px 50px 100px 50px;
+    padding: 10.4167vw 3.4722vw 6.9444vw 3.4722vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
+    gap: 0.6944vw;
     align-self: stretch;
     background-image: url('../../public/hero-bg.png');
     background-size: cover;
@@ -30,7 +30,7 @@
     align-self: stretch;
     color: var(--blue-5, #003249);
     font-family: var(--font-young-serif);
-    font-size: 64px;
+    font-size: 4.4444vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -44,7 +44,7 @@
     align-self: stretch;
     color: #000;
     font-family: var(--font-averia-serif-libre);
-    font-size: 24px;
+    font-size: 1.6667vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -52,10 +52,10 @@
 
 .page-section {
     display: flex;
-    padding: 0px 50px 120px 50px;
+    padding: 0vw 3.4722vw 8.3333vw 3.4722vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 60px;
+    gap: 4.1667vw;
     background-color: #BDEAFF;
     width: fit-content;
 }
@@ -90,18 +90,18 @@
     position: absolute;
     bottom: 0%;
     width: 100%;
-    height: 25px;
+    height: 1.7361vw;
     background-color: #D3F1FF;
     left: 0;
-    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-    border-radius: 3px;
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
+    border-radius: 0.2083vw;
 }
 
 .section-header-text {
     position: relative;
     color: var(--blue-5, #003249);
     font-family: 'Rubik', sans-serif;
-    font-size: 64px;
+    font-size: 4.4444vw;
     font-weight: 700;
     line-height: normal;
     z-index: 2;
@@ -112,7 +112,7 @@
 
     color: #000;
     font-family: "PT Sans";
-    font-size: 36px;
+    font-size: 2.5vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -130,7 +130,7 @@
 .h2 {
     color: #000;
     font-family: "Averia Serif Libre";
-    font-size: 40px;
+    font-size: 2.7778vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -139,31 +139,31 @@
 .info-blocks {
     display: flex;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
     align-self: stretch;
 }
 
 .info-column-left {
     display: flex;
-    height: 1164px;
+    height: 80.8333vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
     flex: 1 0 0;
 }
 
 .info-block {
     display: flex;
-    padding: 40px 30px;
+    padding: 2.7778vw 2.0833vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 40px;
+    gap: 2.7778vw;
     align-self: stretch;
 
-    border-radius: 10px;
+    border-radius: 0.6944vw;
     background-image: url('../../public/info-block-bg.jpg');
     background-size: cover;
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    box-shadow: 0vw 0.2778vw 0.2778vw 0vw rgba(0, 0, 0, 0.25);
 }
 
 .info-block-center {
@@ -179,7 +179,7 @@
 }
 
 .info-block-tape {
-    padding: 40px 0 0 0;
+    padding: 2.7778vw 0 0 0;
     box-sizing: border-box;
     height: auto;
     position: relative;
@@ -191,7 +191,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
     align-self: stretch;
 }
 
@@ -199,7 +199,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 40px;
+    gap: 2.7778vw;
     align-self: stretch;
     width: fit-content;
 }
@@ -208,7 +208,7 @@
     position: relative;
     box-sizing: border-box;
     display: flex;
-    gap: 10px;
+    gap: 0.6944vw;
 }
 
 .info-block-header::before {
@@ -216,16 +216,16 @@
     position: absolute;
     bottom: 0%;
     width: 100%;
-    height: 17px;
+    height: 1.1806vw;
     background-color: #F6FBC4;
     left: 0;
-    border-radius: 1px;
+    border-radius: 0.0694vw;
 }
 
 .info-block-header-text {
     color: var(--blue-5, #003249);
     font-family: "Averia Serif Libre";
-    font-size: 32px;
+    font-size: 2.2222vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -234,13 +234,13 @@
 
 .info-block-content {
     display: flex;
-    padding: 10px;
+    padding: 0.6944vw;
     align-items: flex-start;
     align-self: stretch;
     flex-direction: column;
-    gap: 40px;
+    gap: 2.7778vw;
 
-    border-radius: 10px;
+    border-radius: 0.6944vw;
     background: var(--grey-paper, #FBFBFB);
 }
 
@@ -248,7 +248,7 @@
     flex: 1 0 0;
     color: var(--blue-5, #003249);
     font-family: "PT Sans";
-    font-size: 24px;
+    font-size: 1.6667vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -256,18 +256,23 @@
 
 .tape-down {
     position: absolute;
-    top: 50px;
-    left: 50px;
+    top: 8%;
+    left: 12%;
     transform: translate(-50%, -50%);
     object-fit: contain;
+    width: 15vw;
+    height: 18.0556vw;
 }
 
 .tape-up {
     position: absolute;
-    bottom: 30px;
-    right: 30px;
+    bottom: 2%;
+    right: 10%;
     transform: translate(50%, 50%);
     object-fit: contain;
+    width: 17.9861vw;
+    height: 18.0556vw;
+
 }
 
 .info-column-right {
@@ -275,24 +280,24 @@
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
     flex: 1 0 0;
     align-self: stretch;
 }
 
 .about-arrow {
     display: flex;
-    padding: 20px 30px;
+    padding: 1.3889vw 2.0833vw;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
 }
 
 .arrow-wrapper {
-    width: 246.88px;
-    height: 278.876px;
-    stroke-width: 10px;
+    width: 17.1236vw;
+    height: 19.3625vw;
+    stroke-width: 0.6944vw;
     stroke: var(--blue-5, #003249);
 }
 
@@ -300,7 +305,7 @@
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    gap: 10px;
+    gap: 0.6944vw;
     align-self: stretch;
 }
 
@@ -309,7 +314,7 @@
 
     color: var(--blue-5, #003249);
     font-family: "Averia Serif Libre";
-    font-size: 24px;
+    font-size: 1.6667vw;
     font-style: italic;
     font-weight: 700;
     line-height: normal;
@@ -319,7 +324,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 40px;
+    gap: 2.7778vw;
     align-self: stretch;
 }
 
@@ -333,15 +338,15 @@
 .school-logo {
     width: 100%;
     position: relative;
-    height: 186px;
+    height: 12.9167vw;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
 .harvard-logo {
-    width: 120px;
-    height: 103.5px;
+    width: 8.3333vw;
+    height: 7.1875vw;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -349,17 +354,16 @@
 }
 
 .cornell-logo {
-    width: 110px;
-    height: 111.089px;
+    width: 7.6389vw;
+    height: 7.7146vw;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
-
 .cmu-logo {
-    width: 95px;
-    height: 95.552px;
+    width: 6.5972vw;
+    height: 6.6361vw;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -367,8 +371,8 @@
 }
 
 .mit-logo {
-    width: 130px;
-    height: 68.122px;
+    width: 9.0278vw;
+    height: 4.7292vw;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -376,19 +380,18 @@
 }
 
 .rice-logo {
-    width: 115px;
-    height: 125.849px;
+    width: 7.9861vw;
+    height: 8.7396vw;
     flex-shrink: 0;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
-
 .org-logos {
     display: flex;
     align-items: flex-start;
-    gap: 30px;
+    gap: 2.0833vw;
     align-self: stretch;
 }
 
@@ -396,25 +399,32 @@
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
     align-self: stretch;
 }
 
 .star-dark {
     fill: var(--blue-4, #007EA7);
+    width: 2.7778vw;
+    height: 2.6389vw;
+}
+
+.star-light {
+    width: 2.7778vw;
+    height: 2.6389vw;
 }
 
 .crescent-buttons {
     display: flex;
-    padding: 40px 0px;
+    padding: 2.7778vw 0vw;
     align-items: flex-start;
-    gap: 75px;
+    gap: 5.2083vw;
     align-self: stretch;
 }
 
 .crescent-button {
-    width: 331.579px;
-    height: 313.158px;
+    width: 23.0264vw;
+    height: 21.7424vw;
     flex-shrink: 0;
     position: relative;
     transition: transform 0.3s ease;
@@ -431,12 +441,12 @@
     left: 60%;
     transform: translate(-50%, -50%);
     width: 100%;
-    padding: 0 20px;
+    padding: 0 1.3889vw;
     box-sizing: border-box;
 
     color: var(--blue-5, #003249);
     font-family: "Averia Serif Libre";
-    font-size: 48px;
+    font-size: 3.3333vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -447,18 +457,18 @@
 }
 
 .vline {
-    width: 5px;
-    height: 313.158px;
+    width: 0.3472vw;
+    height: 21.7431vw;
 
     background: var(--blue-bg, #BDEAFF);
 }
 
 .footer {
     display: flex;
-    padding: 100px 50px 50px 50px;
+    padding: 6.9444vw 3.4722vw 3.4722vw 3.4722vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 75px;
+    gap: 5.2083vw;
     align-self: stretch;
 
     background: var(--blue-5, #003249);
@@ -468,7 +478,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 30px;
+    gap: 2.0833vw;
     align-self: stretch;
 }
 
@@ -477,7 +487,7 @@
 
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 36px;
+    font-size: 2.5vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -486,17 +496,17 @@
 
 .footer-items {
     display: flex;
-    padding: 0px 50px;
+    padding: 0vw 3.4722vw;
     justify-content: flex-end;
     align-items: center;
-    gap: 25px;
+    gap: 1.7361vw;
     align-self: stretch;
 }
 
 .footer-mini-paragraph {
     color: var(--white, #FFF);
     font-family: "Averia Serif Libre";
-    font-size: 24px;
+    font-size: 1.6667vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -504,17 +514,17 @@
 
 .footer-insta-icon {
     display: flex;
-    width: 45px;
-    height: 45px;
+    width: 3.125vw;
+    height: 3.125vw;
     justify-content: center;
     align-items: center;
 }
 
 .footer-mail-icon {
     display: flex;
-    width: 50px;
-    height: 50px;
-    padding: 8.333px 0px;
+    width: 3.4722vw;
+    height: 3.4722vw;
+    padding: 0.5787vw 0vw;
     justify-content: center;
     align-items: center;
 }
@@ -523,15 +533,15 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.3889vw;
     align-self: stretch;
 }
 
 .footer-hline {
-    height: 0px;
-    align-self: stretch;    
+    height: 0vw;
+    align-self: stretch;
 
-    stroke-width: 5px;
+    stroke-width: 0.3472vw;
     stroke: var(--blue-bg, #BDEAFF);
 }
 
@@ -544,24 +554,28 @@
 
 .footer-left-links {
     display: flex;
-    padding: 10px 0px;
+    padding: 0.6944vw 0vw;
     justify-content: center;
     align-items: flex-start;
-    gap: 10px;
+    gap: 0.6944vw;
 }
 
 .footer-link-text {
     color: var(--white, #FFF);
     font-family: "PT Sans";
-    font-size: 18px;
+    font-size: 1.25vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
 }
 
 .footer-vline {
-    width: 1px;
-    height: 23px;
+    width: 0.0694vw;
+    height: 1.5972vw;
     background: var(--blue-bg, #BDEAFF);
 }
 
+.endorse-logo {
+    width: 10.2778vw;
+    height: 10.2778vw;
+}

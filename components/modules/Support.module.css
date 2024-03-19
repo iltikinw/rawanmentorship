@@ -2,7 +2,7 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.388888888888889vw;
     align-self: stretch;
 }
 
@@ -11,7 +11,7 @@
 
     color: var(--blue-0, #E3F5FF);
     font-family: "PT Sans";
-    font-size: 24px;
+    font-size: 1.666666666666667vw;
     font-style: italic;
     font-weight: 400;
     line-height: normal;
@@ -23,23 +23,23 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 50px;
+    gap: 3.472222222222222vw;
 }
 
 .form-rows {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 30px;
+    gap: 2.083333333333333vw;
     align-self: stretch;
 }
 
 .donate-amt {
     display: flex;
-    padding: 10px;
+    padding: 0.6944444444444444vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.388888888888889vw;
 }
 
 .h2 {
@@ -47,7 +47,7 @@
 
     color: var(--blue-0, #E3F5FF);
     font-family: "Averia Serif Libre";
-    font-size: 40px;
+    font-size: 2.777777777777778vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -58,20 +58,20 @@
     justify-content: center;
     align-items: flex-start;
 
-    border-radius: 10px;
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 0.6944444444444444vw;
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
 }
 
 .donate-amt-button {
     display: flex;
-    width: 146px;
-    padding: 20px 30px;
+    width: 10.13888888888889vw;
+    padding: 1.388888888888889vw 2.083333333333333vw;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 0.6944444444444444vw;
 
     border-top: none;
-    border-left: 3px solid var(--blue-3, #AAE0FF);
+    border-left: 0.2083333333333333vw solid var(--blue-3, #AAE0FF);
     border-right: none;
     border-bottom: none;
 
@@ -81,7 +81,7 @@
 
     color: var(--blue-5, #003249);
     font-family: Rubik;
-    font-size: 32px;
+    font-size: 2.222222222222222vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -89,19 +89,19 @@
 
 .first-button {
     border-left: none;
-    border-radius: 10px 0px 0px 10px;
+    border-radius: 0.6944444444444444vw 0vw 0vw 0.6944444444444444vw;
 }
 
 .last-button {
-    border-radius: 0px 10px 10px 0px;
+    border-radius: 0vw 0.6944444444444444vw 0.6944444444444444vw 0vw;
 }
 
 .donate-freq {
     display: flex;
-    padding: 10px;
+    padding: 0.6944444444444444vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.388888888888889vw;
     align-self: stretch;
 }
 
@@ -113,14 +113,14 @@
 
 .donate-freq-button {
     display: flex;
-    padding: 20px 30px;
+    padding: 1.388888888888889vw 2.083333333333333vw;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 0.6944444444444444vw;
     flex: 1 0 0;
 
     border-top: none;
-    border-left: 3px solid var(--blue-3, #AAE0FF);
+    border-left: 0.2083333333333333vw solid var(--blue-3, #AAE0FF);
     border-right: none;
     border-bottom: none;
 
@@ -130,7 +130,7 @@
 
     color: var(--blue-5, #003249);
     font-family: Rubik;
-    font-size: 32px;
+    font-size: 2.222222222222222vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -152,14 +152,14 @@
 
 .button {
     display: flex;
-    padding: 20px;
+    padding: 1.388888888888889vw;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 0.6944444444444444vw;
 
-    border-radius: 10px;
+    border-radius: 0.6944444444444444vw;
     background: var(--purple-1, #412234);
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
     transition: background 0.3s;
 }
 
@@ -170,7 +170,7 @@
 .button-text {
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.666666666666667vw;
     font-style: normal;
     font-weight: 500;
     line-height: normal;
@@ -179,10 +179,9 @@
 
 .button-frame {
     display: flex;
-    padding: 10px;
+    padding: 0.6944444444444444vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 10px;
+    gap: 0.6944444444444444vw;
     box-sizing: border-box;
 }
-

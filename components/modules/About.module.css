@@ -12,18 +12,18 @@
     position: absolute;
     bottom: 0%;
     width: 100%;
-    height: 25px;
+    height: 1.7361vw;
     background-color: #003249;
     left: 0;
-    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-    border-radius: 3px;
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
+    border-radius: 0.2083vw;
 }
 
 .section-header-text {
     position: relative;
     color: var(--blue-0, #E3F5FF);
     font-family: 'Rubik', sans-serif;
-    font-size: 64px;
+    font-size: 4.4444vw;
     font-weight: 700;
     line-height: normal;
     z-index: 2;
@@ -33,7 +33,7 @@
     color: var(--blue-0, #E3F5FF);
     text-align: center;
     font-family: "PT Sans";
-    font-size: 36px;
+    font-size: 2.5vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -41,8 +41,8 @@
 
 .meet-team-full {
     position: relative;
-    width: 1070px;
-    height: 1378px;
+    width: 74.3056vw;
+    height: 95.6944vw;
 }
 
 .meet-team-bg {
@@ -52,8 +52,8 @@
     z-index: 0;
 
     display: flex;
-    width: 1070px;
-    height: 1378px;
+    width: 74.3056vw;
+    height: 95.6944vw;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -63,8 +63,8 @@
 }
 
 .meet-team-bg-vector {
-    width: 1070px;
-    height: 1378px;
+    width: 74.3056vw;
+    height: 95.6944vw;
     flex-shrink: 0;
 
     fill: var(--blue-4, #007EA7);
@@ -78,11 +78,11 @@
 
     display: flex;
     width: auto;
-    height: 1378px;
-    padding: 150px 50px 120px 50px;
+    height: 95.6944vw;
+    padding: 10.4167vw 3.4722vw 8.3333vw 3.4722vw;
     flex-direction: column;
     align-items: center;
-    gap: 60px;
+    gap: 4.1667vw;
     flex-shrink: 0;
 }
 
@@ -90,7 +90,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 60px;
+    gap: 4.1667vw;
     align-self: stretch;
 }
 
@@ -98,14 +98,14 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 50px;
+    gap: 3.4722vw;
     align-self: stretch;
 }
 
 .h2 {
     color: var(--white, #FFF);
     font-family: "Averia Serif Libre";
-    font-size: 40px;
+    font-size: 2.7778vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -115,7 +115,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 50px;
+    gap: 3.4722vw;
     align-self: stretch;
 }
 
@@ -123,14 +123,14 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 40px;
+    gap: 2.7778vw;
     align-self: stretch;
 }
 
 .mentor-row {
     display: flex;
     align-items: flex-start;
-    gap: 5px;
+    gap: 0.3472vw;
 }
 
 .mentor-button {
@@ -150,18 +150,18 @@
 
 .mentor-graphic {
     position: relative;
-    width: 188px;
-    height: 202px;
+    width: 13.0556vw;
+    height: 14.0278vw;
 }
 
 .mentor-pic {
     position: relative;
     z-index: 0;
-    width: 170px;
-    height: 187.958px;
+    width: 11.8056vw;
+    height: 13.0544vw;
     flex-shrink: 0;
-    border-radius: 10px;
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 0.6944vw;
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
     object-fit: cover;
     transition: transform 0.3s ease;
 }
@@ -170,8 +170,8 @@
     position: absolute;
     bottom: 0;
     left: -10%;
-    width: 75px;
-    height: 75px;
+    width: 5.2083vw;
+    height: 5.2083vw;
     flex-shrink: 0;
     z-index: 1;
     transition: transform 0.3s ease;
@@ -182,16 +182,16 @@
     flex-direction: column;
     align-items: flex-end;
     padding: 0 10% 0 0;
-    right: calc(right - 20px);
+    right: calc(right - 1.3889vw);
 }
 
 .mentor-name {
     align-self: stretch;
-    
+
     color: var(--white, #FFF);
     text-align: right;
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.6667vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -205,7 +205,7 @@
     color: var(--white, #FFF);
     text-align: right;
     font-family: "PT Sans";
-    font-size: 18px;
+    font-size: 1.25vw;
     font-style: italic;
     font-weight: 400;
     line-height: normal;
@@ -220,24 +220,24 @@
 
 .mentor-blank-image {
     display: flex;
-    width: 170px;
-    padding: 84px 0;
+    width: 11.8056vw;
+    padding: 5.8333vw 0;
     justify-content: center;
     align-items: center;
 
 
-    border-radius: 10px;
+    border-radius: 0.6944vw;
     background: var(--blue-5, #003249);
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
 }
 
 .mentor-blank-text {
     align-self: stretch;
-    
+
     color: var(--blue-0, #E3F5FF);
     text-align: center;
     font-family: Rubik;
-    font-size: 18px;
+    font-size: 1.25vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -247,8 +247,8 @@
     position: absolute;
     bottom: -5%;
     left: -10%;
-    width: 75px;
-    height: 75px;
+    width: 5.2083vw;
+    height: 5.2083vw;
     flex-shrink: 0;
     z-index: 1;
     transition: transform 0.3s ease;
@@ -256,14 +256,14 @@
 
 .button {
     display: flex;
-    padding: 20px;
+    padding: 1.3889vw;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 0.6944vw;
 
-    border-radius: 10px;
+    border-radius: 0.6944vw;
     background: var(--purple-1, #412234);
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    box-shadow: 0vw 0.2778vw 0.2778vw rgba(0, 0, 0, 0.25);
     transition: background 0.3s;
 }
 
@@ -274,7 +274,7 @@
 .button-text {
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.6667vw;
     font-style: normal;
     font-weight: 500;
     line-height: normal;
@@ -283,22 +283,22 @@
 
 .button-columns {
     display: flex;
-    padding: 40px 0px;
+    padding: 2.7778vw 0vw;
     align-items: center;
-    gap: 40px;
+    gap: 2.7778vw;
     align-self: stretch;
 }
 
 .button-columns-right {
     display: flex;
     align-items: flex-start;
-    gap: 75px;
+    gap: 5.2083vw;
     flex: 1 0 0;
     align-self: stretch;
 }
 
 .mentor-join-us-vline {
-    width: 5px;
+    width: 0.3472vw;
     height: 100%;
     background: var(--blue-3, #AAE0FF);
 }
@@ -308,7 +308,7 @@
 
     color: var(--white, #FFF);
     font-family: "PT Sans";
-    font-size: 36px;
+    font-size: 2.5vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;

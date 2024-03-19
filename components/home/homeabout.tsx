@@ -4,8 +4,8 @@ import SectionHeader from '../sectionheader'
 
 import pagestyles from '../modules/Page.module.css'
 
-import tapeDown from '../../public/tape-down.svg'
-import tapeUp   from '../../public/tape-up.svg'
+import tapeDown from '../../public/tape-down.png'
+import tapeUp   from '../../public/tape-up.png'
 
 export default function HomeAbout() {
 

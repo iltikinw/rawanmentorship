@@ -1,9 +1,9 @@
 .navbar {
     display: flex;
     flex: 1;
-    width: 370px;
+    width: 25.6944444444vw;
     height: 100vh;
-    padding: 80px 60px;
+    padding: 5.5555555556vw 4.1666666667vw;
     flex-direction: column;
     align-items: center;
     align-self: stretch;
@@ -15,13 +15,13 @@
 }
 
 .rawan-logo {
-    width: 175px;
-    height: 175px;
+    width: 12.1527777778vw;
+    height: 12.1527777778vw;
 }
 
 .menu-bar {
     display: flex;
-    padding: 20px 0px;
+    padding: 1.3888888889vw 0vw;
     flex-direction: column;
     align-items: flex-start;
     align-self: stretch;
@@ -29,9 +29,9 @@
 
 .menu-item {
     display: flex;
-    padding: 20px 40px 20px 0px;
+    padding: 1.3888888889vw 2.7777777778vw 1.3888888889vw 0vw;
     align-items: center;
-    gap: 15px;
+    gap: calc(1.0416666667vw - 1%);
     align-self: stretch;
     position: relative
 }
@@ -39,7 +39,7 @@
 .menu-item-text {
     color: var(--blue-5, #003249);
     font-family: Rubik;
-    font-size: 32px;
+    font-size: 2.2222222222vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -54,13 +54,13 @@
     display: flex;
     justify-content: center;
     align-items: flex-start;
-    gap: 10px;
+    gap: 0.6944444444vw;
     align-self: stretch;
 }
 
 .star {
-    width: 50px;
-    height: 50px;
+    width: 3.4722222222vw;
+    height: 3.4722222222vw;
     transition: transform 0.3s ease;
     /* Initial rotation state */
     transform: rotate(0deg);
@@ -72,8 +72,8 @@
 }
 
 .menu-item-star {
-    width: 25px;
-    height: 25px;  
+    width: 1.4583333333vw;
+    height: 1.3888888889vw;
     fill: var(--blue-4, #007EA7);
     opacity: 0;
     transition: opacity 0.3s;

@@ -116,7 +116,7 @@ export default function DonateForm() {
                 </div>
             )}
             <div className={support["button-frame"]}>
-                <button onClick={handleDonate} className={support["button"]} style={{ padding: '20px 30px', border: 'none' }}>
+                <button onClick={handleDonate} className={support["button"]} style={{ padding: '1.3888888889vw 2.0833333333vw', border: 'none' }}>
                     <div className={support["button-text"]}>
                         donate
                     </div>

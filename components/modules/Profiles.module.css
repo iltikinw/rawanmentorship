@@ -1,11 +1,11 @@
 .page-section {
     display: flex;
     width: fit-content;
-    padding: 150px 50px;
+    padding: 10.41666667vw 3.47222222vw;
     flex-direction: column;
     align-items: center;
-    gap: 60px;
-    background: linear-gradient(180deg, #BDEAFF 0%, rgba(255, 255, 255, 0.00) 27.28%), 
+    gap: 4.16666667vw;
+    background: linear-gradient(180deg, #BDEAFF 0%, rgba(255, 255, 255, 0.00) 27.28%),
                 url('../../public/bg-moon-pattern.png') repeat;
 }
 
@@ -17,15 +17,15 @@
 
 .mentor-column {
     display: flex;
-    padding: 10px;
+    padding: 0.69444444vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.38888889vw;
     flex: 1 0 0;
 }
 
 .mentor-column-right {
-    padding: 200px 10px 100px 10px;
+    padding: 13.88888889vw 0.69444444vw 6.94444444vw 0.69444444vw;
 }
 
 .mentor-block {
@@ -33,8 +33,8 @@
     flex-direction: column;
     align-items: flex-start;
     align-self: stretch;
-    border-radius: 10px;
-    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    border-radius: 0.69444444vw;
+    box-shadow: 0vw 0.27777778vw 0.27777778vw 0vw rgba(0, 0, 0, 0.25);
 }
 
 .mentor-block-rotate-l {
@@ -47,12 +47,12 @@
 
 .mentor-block-header {
     display: flex;
-    padding: 40px 40px 20px 40px;
+    padding: 2.77777778vw 2.77777778vw 1.38888889vw 2.77777778vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 30px;
+    gap: 2.08333333vw;
     align-self: stretch;
-    border-radius: 10px 10px 0 0;
+    border-radius: 0.69444444vw 0.69444444vw 0 0;
 }
 
 .mentor-block-header-1 {
@@ -78,15 +78,15 @@
     color: var(--white, #FFF);
     text-align: right;
     font-family: Rubik;
-    font-size: 48px;
+    font-size: 3.33333333vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
 }
 
 .mentor-block-name-star {
-    width: 57px;
-    height: 57px;
+    width: 3.95833333vw;
+    height: 3.95833333vw;
 
     fill: #006C8F;
 }
@@ -94,7 +94,7 @@
 .mentor-block-columns {
     display: flex;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.38888889vw;
     align-self: stretch;
 }
 
@@ -111,7 +111,7 @@
 
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.66666667vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -123,7 +123,7 @@
 
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.66666667vw;
     font-style: italic;
     font-weight: 400;
     line-height: normal;
@@ -135,7 +135,7 @@
 
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.66666667vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -143,12 +143,12 @@
 
 .mentor-block-content {
     display: flex;
-    padding: 20px 40px 60px 40px;
+    padding: 1.38888889vw 2.77777778vw 4.16666667vw 2.77777778vw;
     flex-direction: column;
     align-items: flex-start;
-    gap: 20px;
+    gap: 1.38888889vw;
     align-self: stretch;
-    border-radius: 0 0 10px 10px;
+    border-radius: 0 0 0.69444444vw 0.69444444vw;
 }
 
 .mentor-block-content-1 {
@@ -167,14 +167,14 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 7.5px;
+    gap: 0.52083333vw;
     align-self: stretch;
 }
 
 .text-item-heading {
     color: var(--white, #FFF);
     font-family: Rubik;
-    font-size: 24px;
+    font-size: 1.66666667vw;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
@@ -185,7 +185,7 @@
 
     color: var(--white, #FFF);
     font-family: "PT Sans";
-    font-size: 18px;
+    font-size: 1.25vw;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
@@ -197,7 +197,7 @@
     color: var(--blue-4, #007EA7);
     text-align: center;
     font-family: "PT Sans";
-    font-size: 36px;
+    font-size: 2.5vw;
     font-style: italic;
     font-weight: 400;
     line-height: normal;

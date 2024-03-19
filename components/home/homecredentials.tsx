@@ -28,23 +28,23 @@ export default function HomeCredentials() {
                 <div className={pagestyles["school-logos"]}>
                     <div className={pagestyles["school-logo"]}>
                         <img className={pagestyles["harvard-logo"]} alt="Harvard Logo" src={harvardLogo.src}/>
-                        <img alt="Star" src={schoolLogoStar.src}/>
+                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
                         <img className={pagestyles["cornell-logo"]} alt="Cornell Logo" src={cornellLogo.src}/>
-                        <img alt="Star" src={schoolLogoStar.src}/>
+                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
                         <img className={pagestyles["cmu-logo"]} alt="Carnegie Mellon Logo" src={cmuLogo.src}/>
-                        <img alt="Star" src={schoolLogoStar.src}/>
+                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
                         <img className={pagestyles["mit-logo"]} alt="MIT Logo" src={mitLogo.src}/>
-                        <img alt="Star" src={schoolLogoStar.src}/>
+                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
                         <img className={pagestyles["rice-logo"]} alt="Rice Logo" src={riceLogo.src}/>
-                        <img alt="Star" src={schoolLogoStar.src}/>
+                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                 </div>
             </div>

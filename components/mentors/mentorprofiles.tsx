@@ -111,7 +111,7 @@ export default function MentorProfiles () {
                         h8="My favorite maqal temsil:"
                         p3="At tapquche éshek min."
                         h9="I feel most Uyghur when..."
-                        p4="I listen to stories of my parents’ childhoods; Uyghur children share their ambitions, dreams, and aspirations with me; I plan demonstrations and events with other Uyghur youth"
+                        p4="I listen to stories of my parents’ childhoods; Uyghur children share their ambitions, dreams, and aspirations with me; I plan demonstrations and events with other Uyghur youth."
                     />
                     <MentorBlock
                         rotateDir="mentor-block-rotate-r"

@@ -11,7 +11,7 @@ export default function Footer() {
         <div className={pagestyles["footer"]}>
             <div className={pagestyles["footer-top-content"]}>
                 <div className={pagestyles["footer-text"]}>
-                    Rawan Mentorship is ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    Rawan weaves a tapestry of guidance and heritage—nurturing today's Uyghur youth into tomorrow's leaders through the wisdom of mentorship.
                 </div>
                 <div className={pagestyles["footer-items"]}>
                     <div className={pagestyles["footer-mini-paragraph"]}>
@@ -19,12 +19,12 @@ export default function Footer() {
                     </div>
                     <div className={pagestyles["footer-insta-icon"]}>
                         <Link href="https://www.instagram.com/rawanmentorship/">
-                            <img src={igLogo.src} alt="Instagram Logo"/>
+                            <img style={{ width: '100%', height: 'auto' }} src={igLogo.src} alt="Instagram Logo"/>
                         </Link>
                     </div>
                     <div className={pagestyles["footer-mail-icon"]}>
                         <Link href="mailto:contact@rawanmentorship.org">
-                            <img src={mailLogo.src} alt="Email Logo"/>
+                            <img style={{ width: '100%', height: 'auto' }} src={mailLogo.src} alt="Email Logo"/>
                         </Link>
                     </div>
                 </div>
