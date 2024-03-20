@@ -41,7 +41,7 @@ export default function Footer() {
                             Terms and Conditions
                         </Link>
                         <div className={pagestyles["footer-vline"]}/>
-                        <Link className={pagestyles["footer-link-text"]} href="https://www.instagram.com/rawanmentorship/">
+                        <Link className={pagestyles["footer-link-text"]} href="https://docs.google.com/document/d/1BBY_7TYqLaSbKnpA4B5QdZGm1NnQCAGy3JM0c2Itxa0/edit?usp=sharing">
                             Mentorship Agreement
                         </Link>
                     </div>

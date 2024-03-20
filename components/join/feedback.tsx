@@ -19,7 +19,7 @@ export default function Feedback () {
                     We’d love to hear your thoughts on our initiatives and programs! Please feel free to reach out via our feedback form below.
                 </div>
             </div>
-            <Link href="/" style={{ textDecoration: 'none' }}>
+            <Link href="https://forms.gle/nsT71i5Lbqxumi3N8" style={{ textDecoration: 'none' }}>
                 <div className={about["button"]}>
                     <div className={about["button-text"]}>
                         rawan feedback form
