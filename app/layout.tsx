@@ -1,6 +1,7 @@
 import "./globals.css";
 
 import { Averia_Serif_Libre, PT_Sans, Rubik, Young_Serif } from 'next/font/google';
+import { Analytics } from "@vercel/analytics/react"
 
 const averiaSansLibre = Averia_Serif_Libre({
   subsets: ['latin'],
@@ -45,6 +46,7 @@ export default function RootLayout({
       <head />
       <body className={`${averiaSansLibre.variable} ${PTSans.variable} ${rubik.variable} ${youngSerif.variable}`}>
         {children} 
+        <Analytics/>
       </body>
     </html>
   );
