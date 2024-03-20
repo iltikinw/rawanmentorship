@@ -16,7 +16,7 @@
 
 .home-hero {
     display: flex;
-    padding: 10.4167vw 3.4722vw 6.9444vw 3.4722vw;
+    padding: 10.4167% 3.4722vw 6.9444vw 3.4722vw;
     flex-direction: column;
     align-items: flex-start;
     gap: 0.6944vw;

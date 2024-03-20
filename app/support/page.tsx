@@ -8,7 +8,7 @@ import Footer from '@/components/footer'
 
 export const metadata = {
     title: 'Giving to Rawan Mentorship',
-    description: 'Fostering academic and professional excellence among Uyghur youth.'
+    description: 'Rawan Mentorship aims to foster academic and professional excellence among Uyghur youth.'
 }
 
 export default function Page() {

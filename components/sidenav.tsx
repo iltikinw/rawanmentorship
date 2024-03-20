@@ -34,32 +34,34 @@ export default function SideNav() {
     }
 
     return (
-        <div className={navstyles["navbar"]}>
-            <Link href="/" passHref>
-                <img className={navstyles["rawan-logo"]} src={logo.src} alt="Rawan Logo"/>
-            </Link>
-            <div className={navstyles["menu-bar"]}>
-                <MenuItem
-                    name="home"
-                    route="/"
-                />
-                <MenuItem
-                    name="about us"
-                    route="/about"
-                />
-                <MenuItem
-                    name="join rawan"
-                    route="/join"
-                />
-                <MenuItem
-                    name="donate"
-                    route="/support"
-                />
-            </div>
-            <div className={navstyles["stars"]}>
-                <img className={navstyles["star"]} src={starIcon.src}/>
-                <img className={navstyles["star"]} src={starIcon.src}/>
-                <img className={navstyles["star"]} src={starIcon.src}/>
+        <div>
+            <div className={navstyles["navbar"]}>
+                <Link href="/" passHref>
+                    <img className={navstyles["rawan-logo"]} src={logo.src} alt="Rawan Logo"/>
+                </Link>
+                <div className={navstyles["menu-bar"]}>
+                    <MenuItem
+                        name="home"
+                        route="/"
+                    />
+                    <MenuItem
+                        name="about us"
+                        route="/about"
+                    />
+                    <MenuItem
+                        name="join rawan"
+                        route="/join"
+                    />
+                    <MenuItem
+                        name="donate"
+                        route="/support"
+                    />
+                </div>
+                <div className={navstyles["stars"]}>
+                    <img className={navstyles["star"]} src={starIcon.src}/>
+                    <img className={navstyles["star"]} src={starIcon.src}/>
+                    <img className={navstyles["star"]} src={starIcon.src}/>
+                </div>
             </div>
         </div>
     )

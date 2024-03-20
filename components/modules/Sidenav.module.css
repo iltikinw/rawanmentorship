@@ -31,9 +31,9 @@
     display: flex;
     padding: 1.3888888889vw 2.7777777778vw 1.3888888889vw 0vw;
     align-items: center;
-    gap: calc(1.0416666667vw - 1%);
+    gap: 0.5vw;
     align-self: stretch;
-    position: relative
+    position: relative;
 }
 
 .menu-item-text {

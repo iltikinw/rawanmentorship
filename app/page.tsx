@@ -9,6 +9,11 @@ import HomeEndorse     from '@/components/home/endorse'
 import HomeJoinUs      from '@/components/home/joinus'
 import Footer          from '@/components/footer'
 
+export const metadata = {
+  title: 'Rawan Mentorship',
+  description: 'Rawan Mentorship aims to foster academic and professional excellence among Uyghur youth.'
+}
+
 export default function Home() {
   return (
     <main className={pagestyles["page-content"]}>
