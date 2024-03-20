@@ -11,7 +11,7 @@ export default function Footer() {
         <div className={pagestyles["footer"]}>
             <div className={pagestyles["footer-top-content"]}>
                 <div className={pagestyles["footer-text"]}>
-                    Rawan weaves a tapestry of guidance and heritage—nurturing today's Uyghur youth into tomorrow's leaders through the wisdom of mentorship.
+                    Rawan weaves a tapestry of guidance and heritage—nurturing today&apos;s Uyghur youth into tomorrow&apos;s leaders through the wisdom of mentorship.
                 </div>
                 <div className={pagestyles["footer-items"]}>
                     <div className={pagestyles["footer-mini-paragraph"]}>
