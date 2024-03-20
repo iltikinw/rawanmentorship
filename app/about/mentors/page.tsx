@@ -4,6 +4,7 @@ import pagestyles from '../../../components/modules/Page.module.css'
 
 import MentorProfiles from '../../../components/mentors/mentorprofiles';
 import Footer from '@/components/footer'
+import SideNav from '@/components/sidenav'
 
 export const metadata = {
     title: 'Our Mentors',
@@ -12,9 +13,12 @@ export const metadata = {
 
 export default function Page() {
     return (
-        <main className={pagestyles["page-content"]}>
-             <MentorProfiles />
-            <Footer />
-        </main>
+        <div className={pagestyles["page-main"]}>
+            <SideNav />
+            <main className={pagestyles["page-content"]}>
+                <MentorProfiles />
+                <Footer />
+            </main>
+        </div>
     )
 }

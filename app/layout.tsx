@@ -1,9 +1,6 @@
 import "./globals.css";
 
 import { Averia_Serif_Libre, PT_Sans, Rubik, Young_Serif } from 'next/font/google';
-import pagestyles from '../components/modules/Page.module.css'
-
-import SideNav from "@/components/sidenav";
 
 const averiaSansLibre = Averia_Serif_Libre({
   subsets: ['latin'],
@@ -47,10 +44,7 @@ export default function RootLayout({
     <html lang="en">
       <head />
       <body className={`${averiaSansLibre.variable} ${PTSans.variable} ${rubik.variable} ${youngSerif.variable}`}>
-        <div className={pagestyles["page-main"]}>
-          <SideNav />
-          {children} 
-        </div>
+        {children} 
       </body>
     </html>
   );

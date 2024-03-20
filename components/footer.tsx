@@ -33,11 +33,11 @@ export default function Footer() {
                 <div className={pagestyles["footer-hline"]}/>
                 <div className={pagestyles["footer-content-columns"]}>
                     <div className={pagestyles["footer-left-links"]}>
-                        <Link className={pagestyles["footer-link-text"]} href="https://www.instagram.com/rawanmentorship/">
+                        <Link className={pagestyles["footer-link-text"]} href="">
                             Privacy Policy
                         </Link>
                         <div className={pagestyles["footer-vline"]}/>
-                        <Link className={pagestyles["footer-link-text"]} href="https://www.instagram.com/rawanmentorship/">
+                        <Link className={pagestyles["footer-link-text"]} href="">
                             Terms and Conditions
                         </Link>
                         <div className={pagestyles["footer-vline"]}/>

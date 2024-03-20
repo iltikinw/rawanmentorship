@@ -8,6 +8,7 @@ import HomeCredentials from '@/components/home/homecredentials'
 import HomeEndorse     from '@/components/home/endorse'
 import HomeJoinUs      from '@/components/home/joinus'
 import Footer          from '@/components/footer'
+import SideNav         from "@/components/sidenav";
 
 export const metadata = {
   title: 'Rawan Mentorship',
@@ -16,13 +17,16 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className={pagestyles["page-content"]}>
-      <HomeHero />
-      <HomeAbout />
-      <HomeCredentials />
-      <HomeEndorse />
-      <HomeJoinUs />
-      <Footer />
-    </main>
+    <div className={pagestyles["page-main"]}>
+        <SideNav />
+        <main className={pagestyles["page-content"]}>
+          <HomeHero />
+          <HomeAbout />
+          <HomeCredentials />
+          <HomeEndorse />
+          <HomeJoinUs />
+          <Footer />
+        </main>
+    </div>
   );
 }

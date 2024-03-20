@@ -6,6 +6,7 @@ import MeetTeam from '@/components/about/meetteam'
 import PrivacyStatement from '@/components/about/privacystatement'
 import MentorJoinUs from '@/components/about/mentorjoinus'
 import Footer from '@/components/footer'
+import SideNav from '@/components/sidenav'
 
 export const metadata = {
     title: 'About Rawan Mentorship',
@@ -14,11 +15,14 @@ export const metadata = {
 
 export default function Page() {
     return (
-        <main className={pagestyles["page-content"]}>
-            <MeetTeam />
-            <PrivacyStatement />
-            <MentorJoinUs />
-            <Footer />
-        </main>
+        <div className={pagestyles["page-main"]}>
+            <SideNav />
+            <main className={pagestyles["page-content"]}>
+                <MeetTeam />
+                <PrivacyStatement />
+                <MentorJoinUs />
+                <Footer />
+            </main>
+        </div>
     )
 }
