@@ -39,7 +39,7 @@ export default function Support() {
                 <StarsLight />
                 <InfoBlock
                     header="Your contribution matters."
-                    content1="The prosperity of the uyghur future lies in our hands. Be a part of the change and choose to donate to rawan today. Remember, it takes raindrops to fill a lake."
+                    content1="The prosperity of the Uyghur future lies in our hands. Be a part of the change and choose to donate to rawan today. Remember, it takes raindrops to fill a lake."
                     content2="Your generosity will plant seeds of inspiration and growth, cultivating a garden where future Uyghur leaders will flourish. Join us in our journey of empowerment, legacy, and excellence, where your contribution becomes the cornerstone of dreams and the harbinger of a brighter Uyghur future."
                 />
             </div>
