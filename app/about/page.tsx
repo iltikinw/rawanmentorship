@@ -17,7 +17,7 @@ export default function Page() {
     return (
         <div className={pagestyles["page-main"]}>
             <SideNav />
-            <main className={pagestyles["page-content"]}>
+            <main className={`${pagestyles["page-content"]} ${pagestyles["page-content-about"]}`}>
                 <MeetTeam />
                 <PrivacyStatement />
                 <MentorJoinUs />

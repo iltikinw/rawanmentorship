@@ -16,6 +16,10 @@
     box-sizing: border-box;
 }
 
+.page-content-about {
+    background-color: #007EA7;
+}
+
 .home-hero {
     display: flex;
     padding: 10.4167% 3.4722vw 6.9444vw 3.4722vw;
