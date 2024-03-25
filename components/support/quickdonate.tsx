@@ -22,10 +22,10 @@ export default function QuickDonate () {
             <DonateForm />
             <div className={support["legal"]}>
                 <div className={support["legal-paragraph"]}>
-                    
+                    Rawan Mentorship is temporarily part of United Uyghur Youth, a 501(c)(3) not-for-profit organization. As no goods or services are provided to you in return for your charitable contribution, the entire amount of your contribution is tax deductible to the full extent allowed by law.
                 </div>
                 <div className={support["legal-paragraph"]}>
-                    
+                    United Uyghur Youth’s tax ID is 87-1359787.
                 </div>
             </div>
         </div>
