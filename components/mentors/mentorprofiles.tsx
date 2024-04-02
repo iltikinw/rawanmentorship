@@ -13,6 +13,7 @@ import ziloloPic from '../../public/zilolo-pic.png'
 import nigaraPic from '../../public/nigara-pic.png'
 import mahliyaPic from '../../public/mahliya-pic.png'
 import mohammadPic from '../../public/mohammad-pic.png'
+import michaelPic from '../../public/michael-pic.png'
 
 export default function MentorProfiles () {
 
@@ -150,6 +151,25 @@ export default function MentorProfiles () {
                         p3="Qagha balam apaq; kirpe balam yumshaq."
                         h9="I feel most Uyghur when..."
                         p4="I talk with other Uyghurs and relatable shared Uyghur experience and identity are brought up ~ food, music, language."
+                    />
+                    <MentorBlock
+                        rotateDir="mentor-block-rotate-r"
+                        imagePath={michaelPic.src}
+                        headerColor="mentor-block-header-1"
+                        contentColor="mentor-block-content-1"
+                        h1="michael"
+                        h2="University of Washington"
+                        h3="Class of 2026"
+                        h4="Computer Science"
+                        h5="Mentor"
+                        h6="What I do for fun:"
+                        p1="I love hiking, working out, playing basketball, spending time with friends and family, and making cool robots."
+                        h7="I’m serious about:"
+                        p2="Fighting against genocide through the means of technology."
+                        h8="My favorite maqal temsil:"
+                        p3="Uyquda uyat yoq."
+                        h9="I feel most Uyghur when..."
+                        p4="Enjoying a plate full of my mom’s homemade laghman."
                     />
                 </div>
                 <div className={`${profiles["mentor-column-right"]} ${profiles["mentor-column"]}`}>

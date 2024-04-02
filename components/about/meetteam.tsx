@@ -13,6 +13,7 @@ import ziloloPic from '../../public/zilolo-pic.png'
 import nigaraPic from '../../public/nigara-pic.png'
 import mahliyaPic from '../../public/mahliya-pic.png'
 import mohammadPic from '../../public/mohammad-pic.png'
+import michaelPic from '../../public/michael-pic.png'
 import mentorBlank from '../../public/mentor-blank-image.png'
 
 export default function MeetTeam() {
@@ -130,10 +131,10 @@ export default function MeetTeam() {
                                 route={"/about/mentors#mohammad"}
                             />
                             <MentorButton 
-                                imagePath={mentorBlank.src}
-                                mentorName=""
-                                mentorSchool=""
-                                route={""}
+                                imagePath={michaelPic.src}
+                                mentorName="michael"
+                                mentorSchool="U of WA '26"
+                                route={"/about/mentors#michael"}
                             />
                             <MentorButton 
                                 imagePath={mentorBlank.src}
