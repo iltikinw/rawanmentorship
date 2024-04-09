@@ -1,0 +1,219 @@
+.page-content {
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    background: url('../../public/bg-moon-pattern.png') repeat;
+    background-size: 100% auto;
+    min-height: 100vh;
+}
+
+.publication-card-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.6944vw;
+    align-self: stretch;
+}
+
+.publication-card-row {
+    display: flex;
+    padding: 0.6944vw;
+    align-items: flex-start;
+    gap: 1.3889vw;
+    align-self: stretch;
+}
+
+.publication-card {
+    display: flex;
+    width: 21.0417vw;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 0.6944vw;
+    background: var(--blue-4, #007EA7);
+    box-shadow: 0vw 0.2778vw 0.2778vw 0vw rgba(0, 0, 0, 0.25);
+}
+
+.header-content {
+    display: flex;
+    padding: 2.0833vw 2.0833vw 1.3889vw 2.0833vw;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3.4722vw;
+    align-self: stretch;
+
+    border-radius: 0.6944vw 0.6944vw 0vw 0vw;
+    background: var(--blue-4, #007EA7);
+}
+
+.header-h2 {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: "Averia Serif Libre";
+    font-size: 2.2222vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.header-paragraph {
+    align-self: stretch;
+
+    color: var(--white, #FFF);
+    font-family: Rubik;
+    font-size: 1.25vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: lowercase;
+}
+
+.bottom-content {
+    display: flex;
+    padding: 0.6944vw 2.0833vw;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.4722vw;
+    align-self: stretch;
+
+    border-radius: 0vw 0vw 0.6944vw 0.6944vw;
+    background: #006484;
+}
+
+.split-info {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.3889vw;
+    align-self: stretch;
+}
+
+.bottom-paragraph {
+    flex: 1 0 0;
+
+    color: var(--white, #FFF);
+    font-family: "PT Sans";
+    font-size: 0.9722vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.bottom-vline {
+    width: 0.0694vw;
+    height: 1.25vw;
+
+    background: #FFF;
+}
+
+.submit-work {
+    display: flex;
+    padding-top: 2.7778vw;
+    flex-direction: column;
+    align-items: center;
+    gap: 4.1667vw;
+    align-self: stretch;
+}
+
+.submit-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.0833vw;
+    align-self: stretch;
+
+    background: var(--blue-bg, #BDEAFF);
+}
+
+.submit-text-h2 {
+    color: #000;
+    font-family: "Averia Serif Libre";
+    font-size: 2.7778vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.submit-text-paragraph {
+    align-self: stretch;
+
+    color: var(--blue-5, #003249);
+    font-family: "PT Sans";
+    font-size: 2.5vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.poem {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3.4722vw;
+    align-self: stretch;
+}
+
+.title-author {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.3889vw;
+    align-self: stretch;
+}
+
+.title {
+    align-self: stretch;
+
+    color: #000;
+    font-family: "Averia Serif Libre";
+    font-size: 4.4444vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.author {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.3889vw;
+    align-self: stretch;
+}
+
+.author-bold {
+    color: #000;
+    font-family: Rubik;
+    font-size: 2.2222vw;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.author-name {
+    color: #000;
+    font-family: Rubik;
+    font-size: 2.2222vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6944vw;
+    align-self: stretch;
+}
+
+.paragraph {
+    align-self: stretch;
+
+    color: #000;
+    font-family: "PT Sans";
+    font-size: 1.6667vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}

@@ -53,6 +53,10 @@ export default function SideNav() {
                         route="/join"
                     />
                     <MenuItem
+                        name="blog"
+                        route="/blog"
+                    />
+                    <MenuItem
                         name="donate"
                         route="/support"
                     />
