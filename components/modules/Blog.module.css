@@ -3,6 +3,7 @@
     flex-grow: 1;
     flex-direction: column;
     align-items: center;
+    justify-content: space-between;
     box-sizing: border-box;
     background: url('../../public/bg-moon-pattern.png') repeat;
     background-size: 100% auto;
