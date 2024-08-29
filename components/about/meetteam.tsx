@@ -120,9 +120,9 @@ export default function MeetTeam() {
                         </div>
                     </div>
                     <div className={about["mentor-team"]}>
-                        <div className={about["h2"]}>
+                        {/* <div className={about["h2"]}>
                             Mentors
-                        </div>
+                        </div> */}
                         <div className={about["mentor-row"]}>
                             <MentorButton 
                                 imagePath={mohammadPic.src}
