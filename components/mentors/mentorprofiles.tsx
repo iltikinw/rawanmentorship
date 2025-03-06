@@ -131,7 +131,7 @@ export default function MentorProfiles () {
                         h8="My favorite maqal temsil:"
                         p3="Ishligen chishleydu."
                         h9="I feel most Uyghur when..."
-                        p4="I’m dancing! I find so much joy in indulging in Uyghur traditional dance and being able to truly immerse myself in the cultural music with other Uyghurs. It’s a feeling I hold close to my heart."
+                        p4="I feel most Uyghur when I learn more about the Uyghur past and our heritage–hearing of our legacy, our land, and the kingdoms we once ruled gives me hope and passion for the future."
                     />
                     <MentorBlock
                         rotateDir="mentor-block-rotate-l"
