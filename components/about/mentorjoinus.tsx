@@ -50,7 +50,7 @@ export default function MentorJoinUs() {
             <div className={about["button-columns"]}>
                 <div className={page["info-block-text-content"]}>
                     <div className={about["paragraph"]}>
-                        We're constantly looking for hardworking, inspirational people to join our tight-knit team of mentors.
+                        We&apos;re constantly looking for hardworking, inspirational people to join our tight-knit team of mentors.
                     </div>
                     <div className={about["paragraph"]}>
                         Reach out today!

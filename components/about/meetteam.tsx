@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 
 import about from '../modules/About.module.css'
 
@@ -29,7 +30,13 @@ export default function MeetTeam() {
                 <Link href={route}>
                     <div className={about["mentor-graphic"]}>
                         <div className={about["mentor-graphic"]}>
-                            <img className={about["mentor-pic"]} alt="Mentor Picture" src={imagePath}></img>
+                            <Image 
+                                className={about["mentor-pic"]} 
+                                alt="Mentor Picture" 
+                                src={imagePath}
+                                width={200}
+                                height={200}
+                            />
                         </div>
                         <div className={about["moon-and-stars"]}>
                             <svg xmlns="http://www.w3.org/2000/svg" width="84" height="83" viewBox="0 0 84 83" fill="none">
