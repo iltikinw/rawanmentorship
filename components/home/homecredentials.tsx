@@ -27,24 +27,24 @@ export default function HomeCredentials() {
                 </div>
                 <div className={pagestyles["school-logos"]}>
                     <div className={pagestyles["school-logo"]}>
+                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
                         <img className={pagestyles["harvard-logo"]} alt="Harvard Logo" src={harvardLogo.src}/>
-                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
+                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
                         <img className={pagestyles["cornell-logo"]} alt="Cornell Logo" src={cornellLogo.src}/>
-                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
+                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
                         <img className={pagestyles["cmu-logo"]} alt="Carnegie Mellon Logo" src={cmuLogo.src}/>
-                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
+                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
                         <img className={pagestyles["mit-logo"]} alt="MIT Logo" src={mitLogo.src}/>
-                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
+                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
                         <img className={pagestyles["rice-logo"]} alt="Rice Logo" src={riceLogo.src}/>
-                        <img style={{ width: '100%', height: 'auto' }} alt="Star" src={schoolLogoStar.src}/>
                     </div>
                 </div>
             </div>
