@@ -7,13 +7,18 @@ import SectionHeader from '../about/sectionheader'
 import SectionParagraph from '../about/sectionparagraph'
 import StarsLight from '../about/starslight'
 
-import iltikinPic from '../../public/iltikin-pic.png'
+import iltikinPic from '../../public/pfp1.jpg'
 import kosorPic from '../../public/kosor-pic.png'
 import ziloloPic from '../../public/zilolo-pic.png'
 import nigaraPic from '../../public/nigara-pic.png'
 import mahliyaPic from '../../public/mahliya-pic.png'
 import mohammadPic from '../../public/mohammad-pic.png'
 import michaelPic from '../../public/michael-pic.png'
+import alipPic from '../../public/alip-pic.jpeg'
+import leilaPic from '../../public/leila-pic.png'
+import manzuraPic from '../../public/manzura-pic.jpeg'
+import mardanPic from '../../public/mardan-pic.jpeg'
+import jahPic from '../../public/jah.png'
 import mentorBlank from '../../public/mentor-blank-image.png'
 
 export default function MeetTeam() {
@@ -35,8 +40,8 @@ export default function MeetTeam() {
                                     <path d="M43.0074 32.6656C44.0136 31.6594 45.8668 31.25 49.4011 31.25C50.2636 31.25 50.9636 30.55 50.9636 29.6875C50.9636 28.825 50.2636 28.125 49.4011 28.125C45.8668 28.125 44.0136 27.7156 43.0074 26.7094C42.0011 25.7031 41.5886 23.8469 41.5886 20.3125C41.5886 19.45 40.8886 18.75 40.0261 18.75C39.1636 18.75 38.4636 19.45 38.4636 20.3125C38.4636 23.8469 38.0543 25.7031 37.0449 26.7094C36.0355 27.7156 34.1855 28.125 30.6511 28.125C29.7886 28.125 29.0886 28.825 29.0886 29.6875C29.0886 30.55 29.7886 31.25 30.6511 31.25C34.1855 31.25 36.0386 31.6594 37.0449 32.6656C38.0511 33.6719 38.4636 35.5281 38.4636 39.0625C38.4636 39.925 39.1636 40.625 40.0261 40.625C40.8886 40.625 41.5886 39.925 41.5886 39.0625C41.5886 35.5281 41.998 33.6719 43.0074 32.6656Z" fill="#AAE0FF"/>
                                 </g>
                                 <defs>
-                                    <filter id="filter0_d_301_256" x="0.088623" y="0" width="83" height="83" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                    <filter id="filter0_d_301_256" x="0.088623" y="0" width="83" height="83" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+                                    <feFlood floodOpacity="0" result="BackgroundImageFix"/>
                                     <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
                                     <feOffset dy="4"/>
                                     <feGaussianBlur stdDeviation="2"/>
@@ -66,7 +71,7 @@ export default function MeetTeam() {
         <div className={about["meet-team-full"]}>
             <div className={about["meet-team-bg"]}>
                 <div className={about["meet-team-bg-vector"]}>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="1070" height="1378" viewBox="0 0 1070 1378" fill="none">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 1070 1378" preserveAspectRatio="xMidYMin slice" fill="none">
                         <path d="M0 292.633C117.293 115.831 313.169 0 535 0C756.831 0 952.707 115.831 1070 292.633V1378H0V292.633Z" fill="#007EA7"/>
                     </svg>
                 </div>
@@ -120,14 +125,14 @@ export default function MeetTeam() {
                         </div>
                     </div>
                     <div className={about["mentor-team"]}>
-                        {/* <div className={about["h2"]}>
+                        <div className={about["h2"]}>
                             Mentors
-                        </div> */}
+                        </div>
                         <div className={about["mentor-row"]}>
                             <MentorButton 
                                 imagePath={mohammadPic.src}
                                 mentorName="mohammad"
-                                mentorSchool="Yale '21"
+                                mentorSchool="Stanford Law '28"
                                 route={"/about/mentors#mohammad"}
                             />
                             <MentorButton 
@@ -137,10 +142,41 @@ export default function MeetTeam() {
                                 route={"/about/mentors#michael"}
                             />
                             <MentorButton 
-                                imagePath={mentorBlank.src}
-                                mentorName=""
-                                mentorSchool=""
-                                route={""}
+                                imagePath={alipPic.src}
+                                mentorName="alip"
+                                mentorSchool="U of VA '25"
+                                route={"/about/mentors#alip"}
+                            />
+                            <MentorButton 
+                                imagePath={mardanPic.src}
+                                mentorName="mardan"
+                                mentorSchool="Northeastern '26"
+                                route={"/about/mentors#mardan"}
+                            />
+                        </div>
+                    </div>
+                    <div className={about["mentor-team"]}>
+                        {/* <div className={about["h2"]}>
+                            Mentors
+                        </div> */}
+                        <div className={about["mentor-row"]}>
+                            <MentorButton 
+                                imagePath={leilaPic.src}
+                                mentorName="leila"
+                                mentorSchool="Cambridge '26"
+                                route={"/about/mentors#leila"}
+                            />
+                            <MentorButton 
+                                imagePath={manzuraPic.src}
+                                mentorName="manzura"
+                                mentorSchool="U of Cincinatti '26"
+                                route={"/about/mentors#manzura"}
+                            />
+                            <MentorButton 
+                                imagePath={jahPic.src}
+                                mentorName="jawhar"
+                                mentorSchool="Princeton '29"
+                                route={"/about/mentors#jawhar"}
                             />
                         </div>
                     </div>

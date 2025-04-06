@@ -21,8 +21,8 @@ export default function MentorJoinUs() {
                                 <path d="M264.539 48.14C264.978 44.1567 270.15 42.8671 271.959 46.2901L287.412 75.5422C288.218 77.0681 289.931 77.8195 291.636 77.3946L323.142 69.5393C326.849 68.6148 329.327 72.9815 326.81 76.003L304.679 102.563C303.578 103.884 303.357 105.723 304.123 107.175L319.875 136.991C321.664 140.376 318.023 144.367 314.593 142.781L285.947 129.539C284.352 128.802 282.413 129.286 281.22 130.718L259.781 156.447C257.214 159.528 252.483 157.625 252.917 153.686L256.738 118.989C256.924 117.3 256.072 115.729 254.601 115.049L225.03 101.38C221.665 99.8246 222.381 94.6617 226.089 93.7373L257.595 85.882C259.299 85.4571 260.595 83.9553 260.791 82.1796L264.539 48.14Z" fill="#003249"/>
                             </g>
                             <defs>
-                                <filter id="filter0_d_303_263" x="0" y="0.849121" width="339.579" height="321.158" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                <filter id="filter0_d_303_263" x="0" y="0.849121" width="339.579" height="321.158" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+                                <feFlood floodOpacity="0" result="BackgroundImageFix"/>
                                 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
                                 <feOffset dy="4"/>
                                 <feGaussianBlur stdDeviation="2"/>
@@ -50,7 +50,7 @@ export default function MentorJoinUs() {
             <div className={about["button-columns"]}>
                 <div className={page["info-block-text-content"]}>
                     <div className={about["paragraph"]}>
-                        We’re constantly looking for hardworking, inspirational people to join our tight-knit team of mentors.
+                        We're constantly looking for hardworking, inspirational people to join our tight-knit team of mentors.
                     </div>
                     <div className={about["paragraph"]}>
                         Reach out today!

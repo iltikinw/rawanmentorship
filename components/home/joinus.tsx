@@ -20,8 +20,8 @@ export default function HomeJoinUs() {
                                 <path d="M264.539 47.2909C264.978 43.3076 270.15 42.0179 271.959 45.441L287.412 74.6931C288.218 76.219 289.931 76.9704 291.636 76.5455L323.142 68.6901C326.849 67.7657 329.327 72.1324 326.81 75.1539L304.679 101.714C303.578 103.035 303.357 104.874 304.123 106.326L319.875 136.142C321.664 139.527 318.023 143.518 314.593 141.932L285.947 128.69C284.352 127.953 282.413 128.437 281.22 129.869L259.781 155.598C257.214 158.679 252.483 156.776 252.917 152.836L256.738 118.14C256.924 116.451 256.072 114.88 254.601 114.2L225.03 100.531C221.665 98.9755 222.381 93.8126 226.089 92.8882L257.595 85.0328C259.299 84.6079 260.595 83.1062 260.791 81.3305L264.539 47.2909Z" fill="#E3F5FF"/>
                             </g>
                             <defs>
-                                <filter id="filter0_d_287_165" x="0" y="0" width="339.579" height="321.158" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-                                    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                                <filter id="filter0_d_287_165" x="0" y="0" width="339.579" height="321.158" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+                                    <feFlood floodOpacity="0" result="BackgroundImageFix"/>
                                     <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
                                     <feOffset dy="4"/>
                                     <feGaussianBlur stdDeviation="2"/>
@@ -47,7 +47,7 @@ export default function HomeJoinUs() {
                 header="interested? join us!"
             />
             <SectionParagraph
-                paragraph="We’re constantly looking for new mentors and mentees alike, and we have robust organizational resources to support you."
+                paragraph="We're constantly looking for new mentors and mentees alike, and we have robust organizational resources to support you."
             />
             <div className={pagestyles["crescent-buttons"]}>
                 <CrescentButton

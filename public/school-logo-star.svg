@@ -3,8 +3,8 @@
 <path d="M61.1245 5.53618C61.378 0.699196 67.6729 -0.987541 70.311 3.07466L96.7517 43.7899C97.9315 45.6065 100.147 46.4569 102.239 45.8963L149.132 33.3313C153.811 32.0777 157.36 37.5434 154.312 41.3076L123.76 79.0359C122.397 80.7193 122.273 83.089 123.453 84.9057L149.893 125.621C152.531 129.683 148.43 134.748 143.908 133.012L98.5854 115.614C96.5632 114.838 94.271 115.452 92.9078 117.136L62.356 154.864C59.3078 158.628 53.2237 156.293 53.4771 151.456L56.0179 102.975C56.1313 100.812 54.8389 98.8215 52.8166 98.0452L7.49378 80.6474C2.97187 78.9116 3.31295 72.4035 7.99152 71.1499L54.8846 58.5849C56.977 58.0243 58.4703 56.1801 58.5837 54.017L61.1245 5.53618Z" fill="#E3F5FF"/>
 </g>
 <defs>
-<filter id="filter0_d_76_496" x="0.285309" y="0.790771" width="159.163" height="163.939" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<filter id="filter0_d_76_496" x="0.285309" y="0.790771" width="159.163" height="163.939" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+<feFlood floodOpacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
 <feOffset dy="4"/>
 <feGaussianBlur stdDeviation="2"/>

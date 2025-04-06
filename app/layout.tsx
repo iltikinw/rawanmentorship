@@ -14,7 +14,7 @@ const youngSerif = Young_Serif({
   subsets: ['latin'],
   display: 'swap',
   variable: '--font-young-serif',
-  weight: ['400']
+  weight: '400'
 });
 
 const PTSans = PT_Sans({

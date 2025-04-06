@@ -42,7 +42,8 @@
 .meet-team-full {
     position: relative;
     width: 74.3056vw;
-    height: 95.6944vw;
+    height: auto;
+    min-height: 120vw;
 }
 
 .meet-team-bg {
@@ -50,24 +51,28 @@
     top: 0;
     left: 0;
     z-index: 0;
-
     display: flex;
     width: 74.3056vw;
-    height: 95.6944vw;
+    height: 100%;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     flex-shrink: 0;
-
     background: var(--blue-bg, #BDEAFF);
 }
 
 .meet-team-bg-vector {
     width: 74.3056vw;
-    height: 95.6944vw;
+    height: 100%;
     flex-shrink: 0;
-
     fill: var(--blue-4, #007EA7);
+}
+
+.meet-team-bg-vector svg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
 }
 
 .meet-team {
@@ -75,10 +80,9 @@
     top: 0;
     left: 0;
     z-index: 1;
-
     display: flex;
     width: auto;
-    height: 95.6944vw;
+    height: auto;
     padding: 10.4167vw 3.4722vw 8.3333vw 3.4722vw;
     flex-direction: column;
     align-items: center;
@@ -100,6 +104,7 @@
     align-items: center;
     gap: 3.4722vw;
     align-self: stretch;
+    margin-bottom: 4.1667vw;
 }
 
 .h2 {

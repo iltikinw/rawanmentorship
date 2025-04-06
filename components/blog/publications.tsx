@@ -18,6 +18,7 @@ export default function Publications () {
                     <div className={blog["header-content"]}>
                         <div className={blog["header-h2"]}>
                             {title}
+                            {title.toLowerCase().includes('achilirim') && <div><br/></div>}
                         </div>
                         <div className={blog["header-paragraph"]}>
                             {author} - {age}
@@ -57,6 +58,14 @@ export default function Publications () {
                         type = "Poem"
                         date = "April 9, 2024"
                         route = "/blog/beingthebluesister"
+                    />
+                    <PublicationCard 
+                        title = "Achilirim"
+                        author = "qadria yasin"
+                        age = "15"
+                        type = "Art Piece"
+                        date = "April 16, 2024"
+                        route = "/blog/achilirim"
                     />
                 </div>
             </div>

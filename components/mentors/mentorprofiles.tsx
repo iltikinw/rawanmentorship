@@ -7,13 +7,18 @@ import profiles from '../modules/Profiles.module.css'
 import SectionHeader from '../sectionheader'
 import StarsDark from './starsdark'
 
-import iltikinPic from '../../public/iltikin-pic.png'
+import iltikinPic from '../../public/pfp1.jpg'
 import kosorPic from '../../public/kosor-pic.png'
 import ziloloPic from '../../public/zilolo-pic.png'
 import nigaraPic from '../../public/nigara-pic.png'
 import mahliyaPic from '../../public/mahliya-pic.png'
 import mohammadPic from '../../public/mohammad-pic.png'
 import michaelPic from '../../public/michael-pic.png'
+import alipPic from '../../public/alip-pic.jpeg'
+import leilaPic from '../../public/leila-pic.png'
+import manzuraPic from '../../public/manzura-pic.jpeg'
+import mardanPic from '../../public/mardan-pic.jpeg'
+import jahPic from '../../public/jah.png'
 
 export default function MentorProfiles () {
 
@@ -107,12 +112,12 @@ export default function MentorProfiles () {
                         h5="Co-Founder"
                         h6="What I do for fun:"
                         p1="Thrift, flip through old and used books, spend time with friends, and travel"
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="Human rights organizing & activism"
                         h8="My favorite maqal temsil:"
                         p3="At tapquche éshek min."
                         h9="I feel most Uyghur when..."
-                        p4="I listen to stories of my parents’ childhoods; Uyghur children share their ambitions, dreams, and aspirations with me; I plan demonstrations and events with other Uyghur youth."
+                        p4="I listen to stories of my parents' childhoods; Uyghur children share their ambitions, dreams, and aspirations with me; I plan demonstrations and events with other Uyghur youth."
                     />
                     <MentorBlock
                         rotateDir="mentor-block-rotate-r"
@@ -126,7 +131,7 @@ export default function MentorProfiles () {
                         h5="Co-Founder"
                         h6="What I do for fun:"
                         p1="I love travel, hiking, art, and creative writing!"
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="East Turkestan independence. I dream of one day returning back to the land of our people and of our culture. Free the Uyghurs!!!"
                         h8="My favorite maqal temsil:"
                         p3="Ishligen chishleydu."
@@ -145,7 +150,7 @@ export default function MentorProfiles () {
                         h5="Co-Founder"
                         h6="What I do for fun:"
                         p1="Tennis and cross-stitch!"
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="Combining my interests in STEM and Business to become an entrepreneur. I majored in chemical engineering and will be getting my MBA in a couple of years. I hope to one day be able to be an entrepreneur and have my own clean tech startup or join one early one."
                         h8="My favorite maqal temsil:"
                         p3="Qagha balam apaq; kirpe balam yumshaq."
@@ -164,12 +169,50 @@ export default function MentorProfiles () {
                         h5="Mentor"
                         h6="What I do for fun:"
                         p1="I love hiking, working out, playing basketball, spending time with friends and family, and making cool robots."
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="Fighting against genocide through the means of technology."
                         h8="My favorite maqal temsil:"
                         p3="Uyquda uyat yoq."
                         h9="I feel most Uyghur when..."
-                        p4="Enjoying a plate full of my mom’s homemade laghman."
+                        p4="Enjoying a plate full of my mom's homemade laghman."
+                    />
+                    <MentorBlock
+                        rotateDir="mentor-block-rotate-l"
+                        imagePath={alipPic.src}
+                        headerColor="mentor-block-header-2"
+                        contentColor="mentor-block-content-2"
+                        h1="alip"
+                        h2="University of Virginia"
+                        h3="Class of 2025"
+                        h4="Computer Science"
+                        h5="Mentor"
+                        h6="What I do for fun:"
+                        p1="Playing basketball and discovering new movies!"
+                        h7="I'm serious about:"
+                        p2="Using the skills and knowledge I've gathered to empower the next generation of Uyghur youth."
+                        h8="My favorite maqal temsil:"
+                        p3="Sevir qilsang ghoridin halwa pütër."
+                        h9="I feel most Uyghur when..."
+                        p4="Listening to Uyghur music, enjoying my mom's delicious cooking, and sharing our culture with my friends and peers."
+                    />
+                    <MentorBlock
+                        rotateDir="mentor-block-rotate-r"
+                        imagePath={leilaPic.src}
+                        headerColor="mentor-block-header-3"
+                        contentColor="mentor-block-content-3"
+                        h1="leila"
+                        h2="Cambridge University"
+                        h3="Class of 2026"
+                        h4="History and Politics"
+                        h5="Mentor"
+                        h6="What I do for fun:"
+                        p1="I love reading fiction, especially translated works. I love to travel and spend time exploring new places."
+                        h7="I'm serious about:"
+                        p2="Trying my best to learn Uyghurche!"
+                        h8="My favorite maqal temsil:"
+                        p3="Jahan saña baqmisa, sen Jahan’gha baq."
+                        h9="I feel most Uyghur when..."
+                        p4="I drink etken chai."
                     />
                 </div>
                 <div className={`${profiles["mentor-column-right"]} ${profiles["mentor-column"]}`}>
@@ -185,12 +228,12 @@ export default function MentorProfiles () {
                         h5="Co-Founder"
                         h6="What I do for fun:"
                         p1="I love the outdoors: mountain biking, hiking, running, or simply enjoying a nice view."
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="Using technology to preserve Uyghur culture and language."
                         h8="My favorite maqal temsil:"
                         p3="Awwal oyla andin sözle."
                         h9="I feel most Uyghur when..."
-                        p4="I’m taking steps towards the collective freedom of our Uyghur people with my inspiring peers."
+                        p4="I'm taking steps towards the collective freedom of our Uyghur people with my inspiring peers."
                     />
                     <MentorBlock
                         rotateDir="mentor-block-rotate-l"
@@ -204,7 +247,7 @@ export default function MentorProfiles () {
                         h5="Co-Founder"
                         h6="What I do for fun:"
                         p1="I love reading, listening to music, and yoga!"
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="I hope to attend grad school for Cognitive Science (or something adjacent) and potentially go into industry or academia afterward! I still haven't decided so I'm open to anything (except for med school)."
                         h8="My favorite maqal temsil:"
                         p3="Eqil yashta emes, bashta."
@@ -223,12 +266,69 @@ export default function MentorProfiles () {
                         h5="Mentor"
                         h6="What I do for fun:"
                         p1="Snorkeling, long-distance running, and being on the water."
-                        h7="I’m serious about:"
+                        h7="I'm serious about:"
                         p2="Learning more about the world through travel and trying new things outside of my comfort zone."
                         h8="My favorite maqal temsil:"
                         p3="Bir novdan mingtta meva etishadi."
                         h9="I feel most Uyghur when..."
                         p4="I'm in the kitchen helping my parents prepare a meal or teaching my friends about my Uyghur background."
+                    />
+                    <MentorBlock
+                        rotateDir="mentor-block-rotate-l"
+                        imagePath={manzuraPic.src}
+                        headerColor="mentor-block-header-1"
+                        contentColor="mentor-block-content-1"
+                        h1="manzura"
+                        h2="University of Cincinatti"
+                        h3="Class of 2026"
+                        h4="Nursing"
+                        h5="Mentor"
+                        h6="What I do for fun:"
+                        p1="I love taking long walks, making new recipes, and spending time with family and friends."
+                        h7="I'm serious about:"
+                        p2="Bringing transformative healthcare to vulnerable populations, ensuring that everyone has access to medical care they deserve."
+                        h8="My favorite maqal temsil:"
+                        p3="Bilmeslik eyib emes, sorimasliq eyib."
+                        h9="I feel most Uyghur when..."
+                        p4="I am listening to my grandmas stories of her childhood while enjoying her homemade laghman."
+                    />
+                    <MentorBlock
+                        rotateDir="mentor-block-rotate-r"
+                        imagePath={mardanPic.src}
+                        headerColor="mentor-block-header-2"
+                        contentColor="mentor-block-content-2"
+                        h1="mardan"
+                        h2="Northeastern University"
+                        h3="Class of 2026"
+                        h4="Data Analytics Engineering"
+                        h5="Mentor"
+                        h6="What I do for fun:"
+                        p1="I like to play soccer, listen to music, and enjoy exploring new food joints."
+                        h7="I'm serious about:"
+                        p2="Leveraging technology to drive positive change for the Uyghur community."
+                        h8="My favorite maqal temsil:"
+                        p3="Ashliq asan, hudaliq tas."
+                        h9="I feel most Uyghur when..."
+                        p4="I’m making laghman. I love indulging in the traditional flavors of our homeland and enjoy sharing them with my family and friends."
+                    />
+                    <MentorBlock
+                        rotateDir="mentor-block-rotate-l"
+                        imagePath={jahPic.src}
+                        headerColor="mentor-block-header-3"
+                        contentColor="mentor-block-content-3"
+                        h1="jawhar"
+                        h2="Princeton University"
+                        h3="Class of 2029"
+                        h4=""
+                        h5="Mentor"
+                        h6="What I do for fun:"
+                        p1=""
+                        h7="I'm serious about:"
+                        p2=""
+                        h8="My favorite maqal temsil:"
+                        p3=""
+                        h9="I feel most Uyghur when..."
+                        p4=""
                     />
                 </div>
             </div>
