@@ -145,13 +145,13 @@ export default function MeetTeam() {
                             <MentorButton 
                                 imagePath={michaelPic.src}
                                 mentorName="michael"
-                                mentorSchool="U of WA '26"
+                                mentorSchool="U of Washington '26"
                                 route={"/about/mentors#michael"}
                             />
                             <MentorButton 
                                 imagePath={alipPic.src}
                                 mentorName="alip"
-                                mentorSchool="U of VA '25"
+                                mentorSchool="U of Virginia '25"
                                 route={"/about/mentors#alip"}
                             />
                             <MentorButton 
