@@ -319,16 +319,16 @@ export default function MentorProfiles () {
                         h1="jawhar"
                         h2="Princeton University"
                         h3="Class of 2029"
-                        h4=""
+                        h4="Public Policy"
                         h5="Mentor"
                         h6="What I do for fun:"
-                        p1=""
+                        p1="Write poetry, make music, design jewelry, and spend time with family."
                         h7="I'm serious about:"
-                        p2=""
+                        p2="Empowering underrepresented voices."
                         h8="My favorite maqal temsil:"
-                        p3=""
+                        p3="Eytqan soz, atqan oq."
                         h9="I feel most Uyghur when..."
-                        p4=""
+                        p4="Looking through my family's old photo albums, seeing the landscapes of weten and my parents when they were younger."
                     />
                 </div>
             </div>
