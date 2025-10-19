@@ -219,6 +219,22 @@
     line-height: normal;
 }
 
+.paragraph-list {
+    margin: 0;
+    padding-left: 2.0833vw;
+
+    color: #000;
+    font-family: "PT Sans";
+    font-size: 1.6667vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.paragraph-list li {
+    margin-bottom: 0.4861vw;
+}
+
 .artwork {
     display: flex;
     width: 100%;
