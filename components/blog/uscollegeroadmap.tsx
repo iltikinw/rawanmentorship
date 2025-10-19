@@ -67,7 +67,7 @@ export default function USCollegeRoadmap () {
                     <ul className={blog["paragraph-list"]}>
                         <li>Official high school transcripts, including certified English translations if the originals are in another language</li>
                         <li>Predicted grades (especially important for IB or national curricula with forecast grading)</li>
-                        <li>Common App personal essay (~650 words) plus school-specific supplements such as "Why this college?" prompts</li>
+                        <li>Common App personal essay (~650 words) plus school-specific supplements such as &ldquo;Why this college?&rdquo; prompts</li>
                         <li>Two teacher recommendations plus one from a counselor or school official; extracurricular mentors can provide additional context when allowed</li>
                         <li>An activities list or resume highlighting leadership, service, competitions, internships, and creative work</li>
                     </ul>

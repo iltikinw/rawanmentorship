@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 
 import SectionHeader from '../sectionheader'
 
@@ -82,7 +83,7 @@ export default function HomeAbout() {
                         rotateDir="info-block-rotate-r"
                     />
                     <div className={pagestyles["info-block-tape"]}>
-                        <img className={pagestyles["tape-down"]} alt="" src={tapeDown.src} />
+                        <Image className={pagestyles["tape-down"]} alt="" src={tapeDown} />
                         <InfoBlockLong
                             header1="Workshops"
                             content1="Webinars and events focused on academic concerns"
@@ -93,7 +94,7 @@ export default function HomeAbout() {
                             header3="Exclusive Resources"
                             content3="Past essays, resume examples and templates, internship guidance, and more"
                         />
-                        <img className={pagestyles["tape-up"]} alt="" src={tapeUp.src} />
+                        <Image className={pagestyles["tape-up"]} alt="" src={tapeUp} />
                     </div>
                 </div>
                 <div className={pagestyles["info-column-right"]}>

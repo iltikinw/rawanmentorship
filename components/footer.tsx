@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 
 import pagestyles from './modules/Page.module.css'
 
@@ -19,12 +20,12 @@ export default function Footer() {
                     </div>
                     <div className={pagestyles["footer-insta-icon"]}>
                         <Link href="https://www.instagram.com/rawanmentorship/">
-                            <img style={{ width: '100%', height: 'auto' }} src={igLogo.src} alt="Instagram Logo"/>
+                            <Image style={{ width: '100%', height: 'auto' }} src={igLogo} alt="Instagram Logo" />
                         </Link>
                     </div>
                     <div className={pagestyles["footer-mail-icon"]}>
                         <Link href="mailto:contact@rawanmentorship.org">
-                            <img style={{ width: '100%', height: 'auto' }} src={mailLogo.src} alt="Email Logo"/>
+                            <Image style={{ width: '100%', height: 'auto' }} src={mailLogo} alt="Email Logo" />
                         </Link>
                     </div>
                 </div>

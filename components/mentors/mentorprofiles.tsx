@@ -1,4 +1,5 @@
 import React from "react";
+import Image, { StaticImageData } from "next/image";
 
 import page from "../modules/Page.module.css";
 import about from "../modules/About.module.css";
@@ -52,7 +53,7 @@ export default function MentorProfiles() {
     p4,
   }: {
     rotateDir: any;
-    imagePath: any;
+    imagePath: StaticImageData;
     headerColor: any;
     contentColor: any;
     h1: any;
@@ -99,11 +100,11 @@ export default function MentorProfiles() {
             </div>
           </div>
           <div className={profiles["mentor-block-columns"]}>
-            <img
+            <Image
               className={about["mentor-pic"]}
               alt="Mentor Picture"
               src={imagePath}
-            ></img>
+            />
             <div className={profiles["mentor-block-headers"]}>
               <div className={profiles["mentor-block-h2"]}>{h2}</div>
               <div className={profiles["mentor-block-h3"]}>{h3}</div>
@@ -139,7 +140,7 @@ export default function MentorProfiles() {
         <div className={profiles["mentor-column"]}>
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={kosorPic.src}
+            imagePath={kosorPic}
             headerColor="mentor-block-header-1"
             contentColor="mentor-block-content-1"
             h1="kawsar"
@@ -158,7 +159,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={ziloloPic.src}
+            imagePath={ziloloPic}
             headerColor="mentor-block-header-3"
             contentColor="mentor-block-content-3"
             h1="zilala"
@@ -177,7 +178,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={nigaraPic.src}
+            imagePath={nigaraPic}
             headerColor="mentor-block-header-2"
             contentColor="mentor-block-content-2"
             h1="nigara"
@@ -196,7 +197,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={michaelPic.src}
+            imagePath={michaelPic}
             headerColor="mentor-block-header-1"
             contentColor="mentor-block-content-1"
             h1="michael"
@@ -215,7 +216,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={alipPic.src}
+            imagePath={alipPic}
             headerColor="mentor-block-header-2"
             contentColor="mentor-block-content-2"
             h1="alip"
@@ -234,7 +235,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={leilaPic.src}
+            imagePath={leilaPic}
             headerColor="mentor-block-header-3"
             contentColor="mentor-block-content-3"
             h1="leila"
@@ -253,7 +254,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={aykutPic.src}
+            imagePath={aykutPic}
             headerColor="mentor-block-header-1"
             contentColor="mentor-block-content-1"
             h1="aykut"
@@ -276,7 +277,7 @@ export default function MentorProfiles() {
         >
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={iltikinPic.src}
+            imagePath={iltikinPic}
             headerColor="mentor-block-header-2"
             contentColor="mentor-block-content-2"
             h1="iltikin"
@@ -295,7 +296,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={mahliyaPic.src}
+            imagePath={mahliyaPic}
             headerColor="mentor-block-header-1"
             contentColor="mentor-block-content-1"
             h1="mahliya"
@@ -314,7 +315,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={mohammadPic.src}
+            imagePath={mohammadPic}
             headerColor="mentor-block-header-3"
             contentColor="mentor-block-content-3"
             h1="mohammad"
@@ -333,7 +334,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={manzuraPic.src}
+            imagePath={manzuraPic}
             headerColor="mentor-block-header-1"
             contentColor="mentor-block-content-1"
             h1="manzura"
@@ -352,7 +353,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={mardanPic.src}
+            imagePath={mardanPic}
             headerColor="mentor-block-header-2"
             contentColor="mentor-block-content-2"
             h1="mardan"
@@ -371,7 +372,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
-            imagePath={jahPic.src}
+            imagePath={jahPic}
             headerColor="mentor-block-header-3"
             contentColor="mentor-block-content-3"
             h1="jawhar"
@@ -390,7 +391,7 @@ export default function MentorProfiles() {
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
-            imagePath={abdullaPic.src}
+            imagePath={abdullaPic}
             headerColor="mentor-block-header-2"
             contentColor="mentor-block-content-2"
             h1="abdulla"

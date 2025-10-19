@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link'
+import Image from 'next/image'
 
 import navstyles from './modules/Sidenav.module.css'
 
@@ -37,7 +38,7 @@ export default function SideNav() {
         <div>
             <div className={navstyles["navbar"]}>
                 <Link href="/" passHref>
-                    <img className={navstyles["rawan-logo"]} src={logo.src} alt="Rawan Logo"/>
+                    <Image className={navstyles["rawan-logo"]} src={logo} alt="Rawan Logo"/>
                 </Link>
                 <div className={navstyles["menu-bar"]}>
                     <MenuItem
@@ -62,9 +63,9 @@ export default function SideNav() {
                     />
                 </div>
                 <div className={navstyles["stars"]}>
-                    <img className={navstyles["star"]} src={starIcon.src}/>
-                    <img className={navstyles["star"]} src={starIcon.src}/>
-                    <img className={navstyles["star"]} src={starIcon.src}/>
+                    <Image className={navstyles["star"]} src={starIcon} alt=""/>
+                    <Image className={navstyles["star"]} src={starIcon} alt=""/>
+                    <Image className={navstyles["star"]} src={starIcon} alt=""/>
                 </div>
             </div>
         </div>

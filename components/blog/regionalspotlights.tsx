@@ -24,7 +24,7 @@ export default function RegionalSpotlights () {
                 </div>
                 <div className={blog["content"]}>
                     <p className={blog["paragraph"]}>
-                        Every student's context shapes the US application journey. These regional notes highlight common questions we hear from mentees in Turkey, Central Asia (Uzbekistan and Kazakhstan), and Australia so you can anticipate requirements and make confident choices.
+                        Every student&rsquo;s context shapes the US application journey. These regional notes highlight common questions we hear from mentees in Turkey, Central Asia (Uzbekistan and Kazakhstan), and Australia so you can anticipate requirements and make confident choices.
                     </p>
                     <p className={blog["paragraph"]}>
                         <strong>Turkey:</strong> Applying Early Decision can demonstrate commitment and may offer a slight admissions edge, especially because many 11th grade curricula feel lighter than 12th grade. However, ED limits your ability to compare financial aid offers, so balance that commitment against your funding needs.

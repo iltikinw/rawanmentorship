@@ -1,5 +1,6 @@
 import React from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 
 import pagestyles from '../modules/Page.module.css'
 
@@ -25,13 +26,13 @@ export default function HomeEndorse() {
                 </div>
                 <div className={pagestyles["org-logos"]}>
                     <Link href="https://www.thetarimnetwork.com/">
-                        <img className={pagestyles["endorse-logo"]} alt="Tarim Network Logo" src={tarimLogo.src}/>
+                        <Image className={pagestyles["endorse-logo"]} alt="Tarim Network Logo" src={tarimLogo}/>
                     </Link>
                     <Link href="https://uyghurcollective.com/">
-                        <img className={pagestyles["endorse-logo"]} alt="Uyghur Collective Logo" src={uycolLogo.src}/>
+                        <Image className={pagestyles["endorse-logo"]} alt="Uyghur Collective Logo" src={uycolLogo}/>
                     </Link>
                     <Link href="https://www.instagram.com/uniteduyghuryouth/">
-                        <img className={pagestyles["endorse-logo"]} alt="United Uyghur Youth Logo" src={uuyLogo.src}/>
+                        <Image className={pagestyles["endorse-logo"]} alt="United Uyghur Youth Logo" src={uuyLogo}/>
                     </Link>
                 </div>
             </div>

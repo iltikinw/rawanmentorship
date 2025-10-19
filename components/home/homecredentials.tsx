@@ -1,4 +1,5 @@
 import React from 'react'
+import Image from 'next/image'
 
 import SectionHeader from '../sectionheader'
 import SectionParagraph from '../sectionparagraph'
@@ -27,24 +28,24 @@ export default function HomeCredentials() {
                 </div>
                 <div className={pagestyles["school-logos"]}>
                     <div className={pagestyles["school-logo"]}>
-                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
-                        <img className={pagestyles["harvard-logo"]} alt="Harvard Logo" src={harvardLogo.src}/>
+                        <Image className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar}/>
+                        <Image className={pagestyles["harvard-logo"]} alt="Harvard Logo" src={harvardLogo}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
-                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
-                        <img className={pagestyles["cornell-logo"]} alt="Cornell Logo" src={cornellLogo.src}/>
+                        <Image className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar}/>
+                        <Image className={pagestyles["cornell-logo"]} alt="Cornell Logo" src={cornellLogo}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
-                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
-                        <img className={pagestyles["cmu-logo"]} alt="Carnegie Mellon Logo" src={cmuLogo.src}/>
+                        <Image className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar}/>
+                        <Image className={pagestyles["cmu-logo"]} alt="Carnegie Mellon Logo" src={cmuLogo}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
-                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
-                        <img className={pagestyles["mit-logo"]} alt="MIT Logo" src={mitLogo.src}/>
+                        <Image className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar}/>
+                        <Image className={pagestyles["mit-logo"]} alt="MIT Logo" src={mitLogo}/>
                     </div>
                     <div className={pagestyles["school-logo"]}>
-                        <img className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar.src}/>
-                        <img className={pagestyles["rice-logo"]} alt="Rice Logo" src={riceLogo.src}/>
+                        <Image className={pagestyles["star-background"]} alt="Star" src={schoolLogoStar}/>
+                        <Image className={pagestyles["rice-logo"]} alt="Rice Logo" src={riceLogo}/>
                     </div>
                 </div>
             </div>
