@@ -226,28 +226,34 @@
 
 .support-full {
     position: relative;
+    width: 100%;
+    aspect-ratio: 1070 / 908;
+    overflow: hidden;
 }
 
 .support-block {
     position: absolute;
-    top: 0;
-    left: 0;
+    inset: 0;
     z-index: 1;
 
     display: flex;
     padding: 10.4166666667vw 3.4722222222vw 8.3333333333vw 3.4722222222vw;
     flex-direction: column;
-    align-items: flex-start;
     gap: 4.1666666667vw;
-    width: fit-content;
     align-items: center;
-    align-items: center;
+    box-sizing: border-box;
 }
 
 .support-bg {
     position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 1;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.support-bg svg {
+    display: block;
+    width: 100%;
     height: 100%;
 }

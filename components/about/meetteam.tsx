@@ -12,12 +12,10 @@ import iltikinPic from "../../public/pfp1.jpg";
 import kosorPic from "../../public/kosor-pic.png";
 import ziloloPic from "../../public/zilolo-pic.png";
 import nigaraPic from "../../public/nigara-pic.png";
-import mahliyaPic from "../../public/mahliya-pic.png";
 import mohammadPic from "../../public/mohammad-pic.png";
 import michaelPic from "../../public/michael-pic.png";
 import alipPic from "../../public/alip-pic.jpeg";
 import leilaPic from "../../public/leila-pic.png";
-import manzuraPic from "../../public/manzura-pic.jpeg";
 import mardanPic from "../../public/mardan-pic.jpeg";
 import jahPic from "../../public/jah.png";
 import abdullaPic from "../../public/abdulla-pic.jpg";
@@ -172,12 +170,6 @@ export default function MeetTeam() {
                 route={"/about/mentors#zilala"}
               />
               <MentorButton
-                imagePath={mahliyaPic.src}
-                mentorName="mahliya"
-                mentorSchool="Rice '26"
-                route={"/about/mentors#mahliya"}
-              />
-              <MentorButton
                 imagePath={nigaraPic.src}
                 mentorName="nigara"
                 mentorSchool="MIT '23"
@@ -225,12 +217,6 @@ export default function MeetTeam() {
                             Mentors
                         </div> */}
             <div className={about["mentor-row"]}>
-              <MentorButton
-                imagePath={manzuraPic.src}
-                mentorName="manzura"
-                mentorSchool="U of Cincinatti '26"
-                route={"/about/mentors#manzura"}
-              />
               <MentorButton
                 imagePath={jahPic.src}
                 mentorName="jawhar"

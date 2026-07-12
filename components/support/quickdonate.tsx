@@ -10,7 +10,7 @@ import DonateForm from './donateform'
 
 export default function QuickDonate () {
     return (
-        <div className={`${page["page-section-dark"]} ${page["page-section"]}`}>
+        <div className={`${support["quick-donate"]} ${page["page-section-dark"]} ${page["page-section"]}`}>
             <div className={join["heading-text"]} style={{ background: 'none' }}>
                 <SectionHeader
                     header="quick donate"

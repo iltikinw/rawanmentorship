@@ -12,16 +12,16 @@ import iltikinPic from "../../public/pfp1.jpg";
 import kosorPic from "../../public/kosor-pic.png";
 import ziloloPic from "../../public/zilolo-pic.png";
 import nigaraPic from "../../public/nigara-pic.png";
-import mahliyaPic from "../../public/mahliya-pic.png";
 import mohammadPic from "../../public/mohammad-pic.png";
 import michaelPic from "../../public/michael-pic.png";
 import alipPic from "../../public/alip-pic.jpeg";
 import leilaPic from "../../public/leila-pic.png";
-import manzuraPic from "../../public/manzura-pic.jpeg";
 import mardanPic from "../../public/mardan-pic.jpeg";
 import jahPic from "../../public/jah.png";
 import abdullaPic from "../../public/abdulla-pic.jpg";
 import aykutPic from "../../public/aykut-pic.jpg";
+import muzartPic from "../../public/muzart-tuman.png";
+import devranPic from "../../public/devran-turson.png";
 
 export default function MentorProfiles() {
   const TextItem = ({ h, p }: { h: any; p: any }) => {
@@ -72,7 +72,7 @@ export default function MentorProfiles() {
   }) => {
     return (
       <div
-        id={h1}
+        id={String(h1).toLowerCase().replace(/\s+/g, "-")}
         className={`${rotateDir ? profiles[rotateDir] : ""} ${
           profiles["mentor-block"]
         }`}
@@ -295,25 +295,6 @@ export default function MentorProfiles() {
             p4="I'm taking steps towards the collective freedom of our Uyghur people with my inspiring peers."
           />
           <MentorBlock
-            rotateDir="mentor-block-rotate-l"
-            imagePath={mahliyaPic}
-            headerColor="mentor-block-header-1"
-            contentColor="mentor-block-content-1"
-            h1="mahliya"
-            h2="Rice"
-            h3="Class of 2026"
-            h4="CogSci, Applied Math"
-            h5="Co-Founder"
-            h6="What I do for fun:"
-            p1="I love reading, listening to music, and yoga!"
-            h7="I'm serious about:"
-            p2="I hope to attend grad school for Cognitive Science (or something adjacent) and potentially go into industry or academia afterward! I still haven't decided so I'm open to anything (except for med school)."
-            h8="My favorite maqal temsil:"
-            p3="Eqil yashta emes, bashta."
-            h9="I feel most Uyghur when..."
-            p4="I listen to music in Uyghurche with my family; I visit home during the semester and get to taste my mother's cooking; I find myself working with the Rawan team toward our goal of empowering and encouraging Uyghur youth to dream big."
-          />
-          <MentorBlock
             rotateDir="mentor-block-rotate-r"
             imagePath={mohammadPic}
             headerColor="mentor-block-header-3"
@@ -331,25 +312,6 @@ export default function MentorProfiles() {
             p3="Bir novdan mingtta meva etishadi."
             h9="I feel most Uyghur when..."
             p4="I'm in the kitchen helping my parents prepare a meal or teaching my friends about my Uyghur background."
-          />
-          <MentorBlock
-            rotateDir="mentor-block-rotate-l"
-            imagePath={manzuraPic}
-            headerColor="mentor-block-header-1"
-            contentColor="mentor-block-content-1"
-            h1="manzura"
-            h2="University of Cincinatti"
-            h3="Class of 2026"
-            h4="Nursing"
-            h5="Mentor"
-            h6="What I do for fun:"
-            p1="I love taking long walks, making new recipes, and spending time with family and friends."
-            h7="I'm serious about:"
-            p2="Bringing transformative healthcare to vulnerable populations, ensuring that everyone has access to medical care they deserve."
-            h8="My favorite maqal temsil:"
-            p3="Bilmeslik eyib emes, sorimasliq eyib."
-            h9="I feel most Uyghur when..."
-            p4="I am listening to my grandmas stories of her childhood while enjoying her homemade laghman."
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-r"
@@ -407,6 +369,44 @@ export default function MentorProfiles() {
             p3="Bilmeslik eyip emes, ögenmeslik eyip."
             h9="I feel most Uyghur when..."
             p4="When I am eating sangza with etkenchay."
+          />
+          <MentorBlock
+            rotateDir="mentor-block-rotate-l"
+            imagePath={muzartPic}
+            headerColor="mentor-block-header-1"
+            contentColor="mentor-block-content-1"
+            h1="muzart"
+            h2="Cal Poly SLO"
+            h3="Class of 2026"
+            h4="Computer Science"
+            h5="Mentor"
+            h6="What I do for fun:"
+            p1="I like playing soccer, going to the gym, and hanging out with friends."
+            h7="I'm serious about:"
+            p2="Using the things I’ve learned to help make the lives better of those around me."
+            h8="My favorite maqal temsil:"
+            p3="Aldirimang yarey, Sizgimu barey."
+            h9="I feel most Uyghur when..."
+            p4="I get to help my parents cook Uyghur food and when I get to speak Uyghurche to my family and friends."
+          />
+          <MentorBlock
+            rotateDir="mentor-block-rotate-r"
+            imagePath={devranPic}
+            headerColor="mentor-block-header-2"
+            contentColor="mentor-block-content-2"
+            h1="devran"
+            h2="James Madison University"
+            h3="Class of 2028"
+            h4="Computer Science"
+            h5="Mentor"
+            h6="What I do for fun:"
+            p1="Photography, hiking, and making coffee."
+            h7="I'm serious about:"
+            p2="Creating something from scratch that solves problems for a real person."
+            h8="My favorite maqal temsil:"
+            p3="Ayrilghanni éyiq yer, bölüngenni böre yer."
+            h9="I feel most Uyghur when..."
+            p4="I tell someone where I’m from and realize I’m representing more than myself."
           />
         </div>
       </div>

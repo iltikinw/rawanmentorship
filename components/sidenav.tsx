@@ -35,7 +35,7 @@ export default function SideNav() {
     }
 
     return (
-        <div>
+        <aside className={navstyles["sidebar"]}>
             <div className={navstyles["navbar"]}>
                 <Link href="/" passHref>
                     <Image className={navstyles["rawan-logo"]} src={logo} alt="Rawan Logo"/>
@@ -68,6 +68,6 @@ export default function SideNav() {
                     <Image className={navstyles["star"]} src={starIcon} alt=""/>
                 </div>
             </div>
-        </div>
+        </aside>
     )
 }

@@ -43,7 +43,7 @@ export default function Support() {
                     content2="Your generosity will plant seeds of inspiration and growth, cultivating a garden where future Uyghur leaders will flourish. Join us in our journey of empowerment, legacy, and excellence, where your contribution becomes the cornerstone of dreams and the harbinger of a brighter Uyghur future."
                 />
             </div>
-            <div className={page["support-bg"]}>
+            <div className={join["support-bg"]} aria-hidden="true">
                 <svg xmlns="http://www.w3.org/2000/svg" width="1070" height="908" viewBox="0 0 1070 908" fill="none">
                     <path d="M0 292.633C117.293 115.831 313.169 0 535 0C756.831 0 952.707 115.831 1070 292.633V908H0V292.633Z" fill="#007EA7"/>
                 </svg>
