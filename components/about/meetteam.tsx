@@ -20,7 +20,8 @@ import mardanPic from "../../public/mardan-pic.jpeg";
 import jahPic from "../../public/jah.png";
 import abdullaPic from "../../public/abdulla-pic.jpg";
 import aykutPic from "../../public/aykut-pic.jpg";
-import mentorBlank from "../../public/mentor-blank-image.png";
+import muzartPic from "../../public/muzart-tuman.png";
+import devranPic from "../../public/devran-turson.png";
 
 export default function MeetTeam() {
   const MentorButton = ({
@@ -234,6 +235,18 @@ export default function MeetTeam() {
                 mentorName="aykut"
                 mentorSchool="Koç Law '23"
                 route={"/about/mentors#aykut"}
+              />
+              <MentorButton
+                imagePath={muzartPic.src}
+                mentorName="muzart"
+                mentorSchool="Cal Poly SLO '26"
+                route={"/about/mentors#muzart"}
+              />
+              <MentorButton
+                imagePath={devranPic.src}
+                mentorName="devran"
+                mentorSchool="James Madison '28"
+                route={"/about/mentors#devran"}
               />
             </div>
           </div>
