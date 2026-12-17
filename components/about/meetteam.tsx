@@ -22,6 +22,13 @@ import abdullaPic from "../../public/abdulla-pic.jpg";
 import aykutPic from "../../public/aykut-pic.jpg";
 import muzartPic from "../../public/muzart-tuman.png";
 import devranPic from "../../public/devran-turson.png";
+import barnaPic from "../../public/barna-pic.jpg";
+// import erikPic from "../../public/erik-pic.png;
+import yinaPic from "../../public/yina-pic.jpg";
+// import elnurPic from "../../public/elnur-pic.png;
+// import nishanPic from "../../public/nishan-pic.png;
+import samiraPic from "../../public/samira-pic.jpg";
+// import sophiaPic from "../../public/sophia-pic.png;
 
 export default function MeetTeam() {
   const MentorButton = ({
@@ -214,21 +221,12 @@ export default function MeetTeam() {
             </div>
           </div>
           <div className={about["mentor-team"]}>
-            {/* <div className={about["h2"]}>
-                            Mentors
-                        </div> */}
             <div className={about["mentor-row"]}>
               <MentorButton
                 imagePath={jahPic.src}
                 mentorName="jawhar"
                 mentorSchool="Princeton '29"
                 route={"/about/mentors#jawhar"}
-              />
-              <MentorButton
-                imagePath={abdullaPic.src}
-                mentorName="abdulla"
-                mentorSchool="Suffolk '28"
-                route={"/about/mentors#abdulla"}
               />
               <MentorButton
                 imagePath={aykutPic.src}
@@ -247,6 +245,28 @@ export default function MeetTeam() {
                 mentorName="devran"
                 mentorSchool="James Madison '28"
                 route={"/about/mentors#devran"}
+              />
+              <MentorButton
+                imagePath={barnaPic.src}
+                mentorName="barna"
+                mentorSchool="Princeton '29"
+                route={"/about/mentors#barna"}
+              />
+            </div>
+          </div>
+          <div className={about["mentor-team"]}>
+            <div className={about["mentor-row"]}>
+              <MentorButton
+                imagePath={yinaPic.src}
+                mentorName="yina"
+                mentorSchool="Harvard '30"
+                route={"/about/mentors#yina"}
+              />
+              <MentorButton
+                imagePath={samiraPic.src}
+                mentorName="samira"
+                mentorSchool="UC San Diego '29"
+                route={"/about/mentors#samira"}
               />
             </div>
           </div>

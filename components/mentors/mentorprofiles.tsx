@@ -18,10 +18,12 @@ import alipPic from "../../public/alip-pic.jpeg";
 import leilaPic from "../../public/leila-pic.png";
 import mardanPic from "../../public/mardan-pic.jpeg";
 import jahPic from "../../public/jah.png";
-import abdullaPic from "../../public/abdulla-pic.jpg";
 import aykutPic from "../../public/aykut-pic.jpg";
 import muzartPic from "../../public/muzart-tuman.png";
 import devranPic from "../../public/devran-turson.png";
+import barnaPic from "../../public/barna-pic.jpg";
+import yinaPic from "../../public/yina-pic.jpg";
+import samiraPic from "../../public/samira-pic.jpg";
 
 export default function MentorProfiles() {
   const TextItem = ({ h, p }: { h: any; p: any }) => {
@@ -271,6 +273,25 @@ export default function MentorProfiles() {
             h9="I feel most Uyghur when..."
             p4="I listen to 'uchrashqanda'."
           />
+          <MentorBlock
+            rotateDir="mentor-block-rotate-r"
+            imagePath={samiraPic}
+            headerColor="mentor-block-header-2"
+            contentColor="mentor-block-content-2"
+            h1="samira"
+            h2="UC San Diego"
+            h3="Class of 2029"
+            h4="Cognitive Science"
+            h5="Mentor"
+            h6="What I do for fun:"
+            p1="I love playing the guitar, making Spotify playlists, reading, and playing with my cat!"
+            h7="I'm serious about:"
+            p2="Learning about and spreading knowledge on global issues, whether it be the Uyghur genocide or beyond."
+            h8="My favorite maqal temsil:"
+            p3="Piyazning posti tola, exmeqning dosti tola."
+            h9="I feel most Uyghur when..."
+            p4="I watch old Uyghur films with my grandma."
+          />
         </div>
         <div
           className={`${profiles["mentor-column-right"]} ${profiles["mentor-column"]}`}
@@ -351,7 +372,7 @@ export default function MentorProfiles() {
             h9="I feel most Uyghur when..."
             p4="Looking through my family's old photo albums, seeing the landscapes of weten and my parents when they were younger."
           />
-          <MentorBlock
+          {/* <MentorBlock
             rotateDir="mentor-block-rotate-r"
             imagePath={abdullaPic}
             headerColor="mentor-block-header-2"
@@ -369,6 +390,25 @@ export default function MentorProfiles() {
             p3="Bilmeslik eyip emes, ögenmeslik eyip."
             h9="I feel most Uyghur when..."
             p4="When I am eating sangza with etkenchay."
+          /> */}
+          <MentorBlock
+            rotateDir="mentor-block-rotate-r"
+            imagePath={barnaPic}
+            headerColor="mentor-block-header-2"
+            contentColor="mentor-block-content-2"
+            h1="barna"
+            h2="Princeton University"
+            h3="Class of 2029"
+            h4="Biomedical Engineering"
+            h5="Mentor"
+            h6="What I do for fun:"
+            p1="I love to travel, dance, make art, and watch movies!"
+            h7="I'm serious about:"
+            p2="Spreading awareness about the Uyghurs and learning more about our culture."
+            h8="My favorite maqal temsil:"
+            p3="Elge kirseng elingche, sugha kirseng belingche."
+            h9="I feel most Uyghur when..."
+            p4="I hear my parents' stories about their lives back in the homeland or have discussions with other Uyghur youth about our culture!"
           />
           <MentorBlock
             rotateDir="mentor-block-rotate-l"
@@ -407,6 +447,25 @@ export default function MentorProfiles() {
             p3="Ayrilghanni éyiq yer, bölüngenni böre yer."
             h9="I feel most Uyghur when..."
             p4="I tell someone where I’m from and realize I’m representing more than myself."
+          />
+          <MentorBlock
+            rotateDir="mentor-block-rotate-l"
+            imagePath={yinaPic}
+            headerColor="mentor-block-header-2"
+            contentColor="mentor-block-content-2"
+            h1="yina"
+            h2="Harvard"
+            h3="Class of 2030"
+            h4="History, Science, and Philosophy"
+            h5="Mentor"
+            h6="What I do for fun:"
+            p1="Yoga, walking, traveling, and anything with friends!"
+            h7="I'm serious about:"
+            p2="Kindness."
+            h8="My favorite maqal temsil:"
+            p3="At tapquche éshek min."
+            h9="I feel most Uyghur when..."
+            p4="When I’m learning Uyghur."
           />
         </div>
       </div>
