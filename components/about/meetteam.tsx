@@ -28,7 +28,7 @@ import yinaPic from "../../public/yina-pic.jpg";
 // import elnurPic from "../../public/elnur-pic.png;
 // import nishanPic from "../../public/nishan-pic.png;
 import samiraPic from "../../public/samira-pic.jpg";
-// import sophiaPic from "../../public/sophia-pic.png;
+import sophiaPic from "../../public/sophia-pic.jpg";
 
 export default function MeetTeam() {
   const MentorButton = ({
@@ -267,6 +267,12 @@ export default function MeetTeam() {
                 mentorName="samira"
                 mentorSchool="UC San Diego '29"
                 route={"/about/mentors#samira"}
+              />
+              <MentorButton
+                imagePath={sophiaPic.src}
+                mentorName="sophia"
+                mentorSchool="U of Michigan '30"
+                route={"/about/mentors#sophia"}
               />
             </div>
           </div>

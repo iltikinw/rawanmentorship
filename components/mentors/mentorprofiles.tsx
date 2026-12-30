@@ -24,6 +24,7 @@ import devranPic from "../../public/devran-turson.png";
 import barnaPic from "../../public/barna-pic.jpg";
 import yinaPic from "../../public/yina-pic.jpg";
 import samiraPic from "../../public/samira-pic.jpg";
+import sophiaPic from "../../public/sophia-pic.jpg";
 
 export default function MentorProfiles() {
   const TextItem = ({ h, p }: { h: any; p: any }) => {
@@ -277,7 +278,7 @@ export default function MentorProfiles() {
             rotateDir="mentor-block-rotate-r"
             imagePath={samiraPic}
             headerColor="mentor-block-header-2"
-            contentColor="mentor-block-content-2"
+            contentColor="mentor-block-content-3"
             h1="samira"
             h2="UC San Diego"
             h3="Class of 2029"
@@ -291,6 +292,25 @@ export default function MentorProfiles() {
             p3="Piyazning posti tola, exmeqning dosti tola."
             h9="I feel most Uyghur when..."
             p4="I watch old Uyghur films with my grandma."
+          />
+          <MentorBlock
+            rotateDir="mentor-block-rotate-l"
+            imagePath={sophiaPic}
+            headerColor="mentor-block-header-1"
+            contentColor="mentor-block-content-2"
+            h1="sophia"
+            h2="University of Michigan"
+            h3="Class of 2030"
+            h4="Business Administration"
+            h5="Mentor"
+            h6="What I do for fun:"
+            p1="Drawing, painting, and swimming."
+            h7="I'm serious about:"
+            p2="Learning more about Uyghur culture, language, and history."
+            h8="My favorite maqal temsil:"
+            p3="Yette ölchep, bir kes."
+            h9="I feel most Uyghur when..."
+            p4="I’m in the Uyghur countryside."
           />
         </div>
         <div
